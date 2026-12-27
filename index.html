@@ -2307,7 +2307,7 @@ function ghosts(dt){for(const g of GH){g.t-=dt;const F=FA7[g.n],a=I7['m_'+g.n];i
 /* ---------- البيئة المرسومة ---------- */
 const SWAY=[1,1.2,.5,.6,0,1.3,.5,.8,1.1,1.3,0,0],GRS={0:1,1:1,5:1,7:1,9:1};
 function envLoad(n){EV=null;const g={n,...EN7[n]},K=['w','t','c','p','g','b','k'];for(const k of K){const a=g[k+'I']=art(k+n);const f=()=>{if(LVN==n&&!EV&&K.every(q=>g[q+'I'].ok))envBuild(g)};if(a.ok)setTimeout(f,0);else a.on=f}
- for(const k of['cage','lamp','gate','plan','wheel','crys','birds'])art(k);const V=LV[n],s=new Set;for(const e of ENA.length?ENA:EN)s.add(foeN(e));for(const k of s)art('m_'+k);PNO.oLoad(n)}
+ for(const k of['y_coin','y_rose','y_box','y_boxo','cage','lamp','gate','plan','wheel','crys','birds'])art(k);const V=LV[n],s=new Set;for(const e of ENA.length?ENA:EN)s.add(foeN(e));for(const k of s)art('m_'+k);PNO.oLoad(n)}
 function envBuild(g){const n=g.n,im=k=>g[k+'I'].im,F=g.fog,L=[],W2=2000;const bg=mk(W2,1000,c=>{c.drawImage(im('w'),0,0,1000.5,1000);c.translate(W2,0);c.scale(-1,1);c.drawImage(im('w'),0,0,1000.5,1000)});L.push({f:.11,y:-150,im:bg,W:W2,b:null});
  const row=(f,y,hh,K,s0,s1,a,sd)=>L.push({f,y,b:g.bot,im:mk(LW,hh,(c,w,q)=>{seed=sd+n*7;const t=im('t'),p=im('c');for(let i=0;i<K;i++){const o=i%3==2||n==4&&i%2?p:t,H1=(o==p?.8:1)*(s0+R()*(s1-s0)),W1=o.naturalWidth/o.naturalHeight*H1;wrapD(c,o,i*w/K+R()*70-W1/2,q-H1+14,W1,H1)}c.globalCompositeOperation='source-atop';c.globalAlpha=a;c.fillStyle=F;c.fillRect(0,0,w,q);c.globalAlpha=1;c.globalCompositeOperation='source-over';const m=c.createLinearGradient(0,q*.45,0,q);m.addColorStop(0,g.bot+'00');m.addColorStop(1,g.bot);c.fillStyle=m;c.fillRect(0,0,w,q)})});
  row(.24,250,400,9,170,270,.62,31);row(.42,240,440,6,290,400,.42,57);LAY.old=1;
