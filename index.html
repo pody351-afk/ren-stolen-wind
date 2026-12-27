@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="description" content="لعبة نينجا مرسومة: 12 عالم، ألغاز، وزعماء. العب من المتصفح على التليفون أو الكمبيوتر."><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta property="og:type" content="website"><meta property="og:url" content="https://pody351-afk.github.io/ren-stolen-wind/"><meta property="og:title" content="رين والريح المسروقة"><meta property="og:description" content="لعبة نينجا مرسومة: 12 عالم، ألغاز، وزعماء. العب من المتصفح على التليفون أو الكمبيوتر."><meta property="og:image" content="https://pody351-afk.github.io/ren-stolen-wind/cover.jpg"><meta name="twitter:card" content="summary_large_image">
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="description" content="لعبة نينجا مرسومة: 12 عالم، ألغاز، وزعماء. العب من المتصفح على التليفون أو الكمبيوتر."><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta property="og:type" content="website"><meta property="og:url" content="https://pody351-afk.github.io/ren-stolen-wind/"><meta property="og:title" content="REN: The Stolen Wind | رين والريح المسروقة"><meta property="og:description" content="لعبة نينجا مرسومة: 12 عالم، ألغاز، وزعماء. العب من المتصفح على التليفون أو الكمبيوتر."><meta property="og:image" content="https://pody351-afk.github.io/ren-stolen-wind/cover.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="رين"><meta name="theme-color" content="#14092a">
-<title>رين والريح المسروقة</title>
+<title>REN: The Stolen Wind | رين والريح المسروقة</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -14,14 +14,22 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 button.alt{background:#fff2;color:var(--paper)}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-#cine{position:fixed;inset:0;z-index:20;cursor:pointer}#cap{position:absolute;inset:auto 0 0;margin:0 auto;max-width:min(900px,88vw);padding:0 0 max(9.5vh,44px);text-align:center;color:#fff3e4;font:700 clamp(18px,2.5vw,30px)/1.65 Cairo,sans-serif;text-shadow:0 2px 4px #000,0 0 18px #000c;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s;pointer-events:none;text-wrap:balance}#cap.on{opacity:1;transform:none}#cskip{position:absolute;left:max(18px,env(safe-area-inset-left));top:18px;min-height:44px;padding:8px 20px;font:700 16px Cairo,sans-serif;color:#fff3e4;background:#140b22cc;border:2px solid #fff3e466;border-radius:12px;cursor:pointer}#cskip:hover{background:#3a1f4acc}#cine[hidden]{display:none}#stb{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}@media(prefers-reduced-motion:reduce){#cap{transition:none}}
-.fv{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#05030a}#cap{z-index:2}#cskip{z-index:3}#fwait{position:absolute;inset:0;margin:0;display:grid;place-items:center;color:#ffd9e8;font:700 20px Cairo,sans-serif;pointer-events:none}@media(orientation:portrait){.film #cap{inset:calc(50% + 31vw) 0 auto;padding:0}}
-#hud{inset:calc(10px + env(safe-area-inset-top)) calc(12px + env(safe-area-inset-right)) auto calc(12px + env(safe-area-inset-left))!important}
-#pad{inset:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)!important}.ov{padding-left:max(5vw,16px,env(safe-area-inset-left))!important;padding-right:max(5vw,16px,env(safe-area-inset-right))!important}
-#cskip{top:calc(14px + env(safe-area-inset-top))!important}html,body{overscroll-behavior:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}#go3{background:#fff2;color:var(--paper)}#ios{font-size:14px;opacity:.85}
-@media(orientation:portrait) and (pointer:coarse){.fv{object-fit:cover}.film #cap{inset:auto 0 0!important;padding:0 0 calc(9vh + env(safe-area-inset-bottom))!important;font-size:clamp(19px,5.4vw,26px)!important}}
-@media(min-aspect-ratio:19/10) and (pointer:coarse){.fv{object-fit:cover}.film #cap{padding-bottom:max(3.5vh,14px)!important;font-size:20px!important}}
-@media(orientation:landscape) and (max-height:560px) and (pointer:coarse){#jb{left:84px!important;top:calc(100% - 78px)!important;width:112px!important;height:112px!important;margin:-56px 0 0 -56px!important;opacity:.5!important}#jb.p{opacity:.85!important}#jk{width:50px!important;height:50px!important;margin:-25px 0 0 -25px!important}#pad [data-k=a]{width:88px!important;height:88px!important;right:16px!important;bottom:18px!important;opacity:.85}#pad [data-k=j]{width:74px!important;height:74px!important;right:112px!important;bottom:12px!important;opacity:.85}#pad #pb{width:62px!important;height:62px!important;right:24px!important;bottom:114px!important}#say{top:19%!important;font-size:15px}}
+#cine{position:fixed;inset:0;z-index:20;cursor:pointer}#cap{position:absolute;inset:auto 0 0;margin:0 auto;max-width:min(900px,calc(88*var(--vw)));padding:0 0 max(calc(9.5*var(--vh)),44px);text-align:center;color:#fff3e4;font:700 clamp(18px,calc(2.5*var(--vw)),30px)/1.65 Cairo,sans-serif;text-shadow:0 2px 4px #000,0 0 18px #000c;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s;pointer-events:none;text-wrap:balance}#cap.on{opacity:1;transform:none}#cskip{position:absolute;left:max(18px,var(--sl));top:18px;min-height:44px;padding:8px 20px;font:700 16px Cairo,sans-serif;color:#fff3e4;background:#140b22cc;border:2px solid #fff3e466;border-radius:12px;cursor:pointer}#cskip:hover{background:#3a1f4acc}#cine[hidden]{display:none}#stb{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}@media(prefers-reduced-motion:reduce){#cap{transition:none}}
+.fv{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#05030a}#cap{z-index:2}#cskip{z-index:3}#fwait{position:absolute;inset:0;margin:0;display:grid;place-items:center;color:#ffd9e8;font:700 20px Cairo,sans-serif;pointer-events:none}html.tallw .film #cap{inset:calc(50% + calc(31*var(--vw))) 0 auto;padding:0}
+#hud{inset:calc(10px + var(--st)) calc(12px + var(--sr)) auto calc(12px + var(--sl))!important}
+#pad{inset:0 var(--sr) var(--sb) var(--sl)!important}.ov{padding-left:max(calc(5*var(--vw)),16px,var(--sl))!important;padding-right:max(calc(5*var(--vw)),16px,var(--sr))!important}
+#cskip{top:calc(14px + var(--st))!important}html,body{overscroll-behavior:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}#go3{background:#fff2;color:var(--paper)}#ios{font-size:14px;opacity:.85}
+
+html.phl .fv{object-fit:cover}html.phl .film #cap{padding-bottom:max(calc(3.5*var(--vh)),14px)!important;font-size:20px!important}
+html.phl #jb{left:84px!important;top:calc(100% - 78px)!important;width:112px!important;height:112px!important;margin:-56px 0 0 -56px!important;opacity:.5!important}html.phl #jb.p{opacity:.85!important}html.phl #jk{width:50px!important;height:50px!important;margin:-25px 0 0 -25px!important}html.phl #pad [data-k=a]{width:88px!important;height:88px!important;right:16px!important;bottom:18px!important;opacity:.85}html.phl #pad [data-k=j]{width:74px!important;height:74px!important;right:112px!important;bottom:12px!important;opacity:.85}html.phl #pad #pb{width:62px!important;height:62px!important;right:24px!important;bottom:114px!important}html.phl #say{top:19%!important;font-size:15px}
+</style><style>:root{--vw:1vw;--vh:1vh;--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px)}
+html.rot{--sl:env(safe-area-inset-top,0px);--sr:env(safe-area-inset-bottom,0px);--st:env(safe-area-inset-right,0px);--sb:env(safe-area-inset-left,0px)}
+html.rot body{position:fixed;left:100%;top:0;width:var(--W);height:var(--H);transform:rotate(90deg);transform-origin:0 0;overflow:hidden}html.rot .ov{touch-action:pan-x pan-y!important}
+#lg{position:fixed;inset:0;z-index:60;background:radial-gradient(circle at 50% 46%,#2a1440,#0a0514 62%,#05030a);display:grid;place-items:center;cursor:pointer;transition:opacity .55s;overflow:hidden}#lg.go{opacity:0;pointer-events:none}
+#lg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#05030a;opacity:0}#lg.on video{opacity:1}#lg.on #lgt{display:none}
+#lgt{display:grid;justify-items:center;gap:calc(3*var(--vh));color:#ffe3ee;font:700 clamp(17px,calc(4.6*var(--vh)),26px) Cairo,sans-serif}#lgt img{height:calc(58*var(--vh));aspect-ratio:1;animation:lgs 26s linear infinite;filter:drop-shadow(0 0 26px #ff5a9a66)}#lgt b{animation:lgp 1.5s ease-in-out infinite}
+@keyframes lgs{to{transform:rotate(360deg)}}@keyframes lgp{50%{opacity:.35}}
+.ov h1.lh{line-height:1;margin:0 0 6px}.lh img{display:block;width:min(100%,360px);height:auto;filter:drop-shadow(0 4px 18px #000a)}.lh span{display:block;font-size:clamp(17px,calc(2.4*var(--vw)),24px);margin-top:4px;color:#ffd9e6}html.phl .lh img{width:auto;height:calc(31*var(--vh))}html.phl .lh span{font-size:16px}
 </style></head><body>
 <canvas id="c" aria-label="لعبة رين والريح المسروقة"></canvas>
 
@@ -37,7 +45,7 @@ button.alt{background:#fff2;color:var(--paper)}
 #right{display:flex;gap:8px;align-items:center}
 #fox{background:#241a45aa;border-radius:12px;padding:6px 13px;font-weight:700;direction:rtl}
 #pause{pointer-events:auto;min-width:46px;padding:0;background:#241a45aa;color:var(--paper)}
-#say{position:fixed;left:50%;top:15%;transform:translateX(-50%);width:max-content;max-width:min(88vw,560px);text-align:center;background:#241a45d9;border-radius:14px;padding:10px 20px;opacity:0;transition:opacity .3s;pointer-events:none}
+#say{position:fixed;left:50%;top:15%;transform:translateX(-50%);width:max-content;max-width:min(calc(88*var(--vw)),560px);text-align:center;background:#241a45d9;border-radius:14px;padding:10px 20px;opacity:0;transition:opacity .3s;pointer-events:none}
 #say.on{opacity:1}
 #fps{position:fixed;left:12px;bottom:8px;font-size:13px;direction:ltr;pointer-events:none;text-shadow:0 1px 3px #000}
 </style>
@@ -63,20 +71,21 @@ button.alt{background:#fff2;color:var(--paper)}
 <button data-k="j">نط</button><button data-k="a">ضرب</button><button id="pb" data-k="p" hidden></button></div>
 
 <style>
-.ov{position:fixed;inset:0;display:grid;grid-template-columns:minmax(0,1fr);align-items:center;justify-items:start;padding:16px max(5vw,16px);overflow:auto;touch-action:pan-y;background:linear-gradient(270deg,#241a45f2 0,#241a45d0 38%,#241a4500 78%)}
+.ov{position:fixed;inset:0;display:grid;grid-template-columns:minmax(0,1fr);align-items:center;justify-items:start;padding:16px max(calc(5*var(--vw)),16px);overflow:auto;touch-action:pan-y;background:linear-gradient(270deg,#241a45f2 0,#241a45d0 38%,#241a4500 78%)}
 .ov>div{width:min(100%,460px)}
-.ov h1{font:400 clamp(38px,7vw,58px)/1.1 Lalezar,Cairo,sans-serif;margin:0 0 8px}
+.ov h1{font:400 clamp(38px,calc(7*var(--vw)),58px)/1.1 Lalezar,Cairo,sans-serif;margin:0 0 8px}
 .ov p{margin:0 0 12px}
 .ov .b{display:flex;gap:10px;flex-wrap:wrap}
 dl{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;margin:0 0 16px;font-size:15px}
 dt{font-weight:700;color:var(--gold)}dd{margin:0}
 #lan{display:flex;gap:12px;margin:4px 0 12px}#lan i{width:38px;height:50px;border-radius:14px;background:#fff2;border:2px solid #fff1e688}#lan i.on{background:linear-gradient(#ffe9a8,#ff8a4c)}
-@media(max-width:700px){.ov{background:#241a45d6}}
-.wl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:0 0 14px}.wl button{font-size:15px;padding:10px 8px;min-height:44px;line-height:1.35}.wl small{display:block;font-size:12px;letter-spacing:2px;opacity:.85}#wsp{position:absolute;left:7vw;bottom:0;height:min(86vh,680px);max-width:44vw;object-fit:contain;object-position:bottom}@media(max-width:700px){#wsp{opacity:.22;left:0;max-width:100vw}}#fin>div{position:relative}#tkeys{white-space:pre-line}#fp{white-space:pre-line;line-height:1.9}
-@media(max-height:460px){.ov{align-items:start}.ov h1{font-size:32px}.ov p{margin-bottom:6px;font-size:14px}dl{font-size:13px;gap:0 12px;margin-bottom:8px}}
+html.mw7 .ov{background:#241a45d6}
+.wl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:0 0 14px}.wl button{font-size:15px;padding:10px 8px;min-height:44px;line-height:1.35}.wl small{display:block;font-size:12px;letter-spacing:2px;opacity:.85}#wsp{position:absolute;left:calc(7*var(--vw));bottom:0;height:min(calc(86*var(--vh)),680px);max-width:calc(44*var(--vw));object-fit:contain;object-position:bottom}html.mw7 #wsp{opacity:.22;left:0;max-width:calc(100*var(--vw))}#fin>div{position:relative}#tkeys{white-space:pre-line}#fp{white-space:pre-line;line-height:1.9}
+html.mh4 .ov{align-items:start}html.mh4 .ov h1{font-size:32px}html.mh4 .ov p{margin-bottom:6px;font-size:14px}html.mh4 dl{font-size:13px;gap:0 12px;margin-bottom:8px}
 </style>
 <div id="cine" hidden><video id="film" class="fv" playsinline preload="none" hidden></video><video id="film2" class="fv" playsinline preload="none" hidden></video><p id="fwait" hidden>الفيلم بيحمّل…</p><p id="cap" aria-live="polite"></p><button id="cskip">تخطي</button></div>
-<div class="ov" id="start"><div><h1>رين والريح المسروقة</h1>
+<div id="lg" role="button" tabindex="0" aria-label="ابدأ"><div id="lgt" hidden><img src="a/logo_e.webp" alt=""><b>اضغط في أي مكان</b></div><video id="lgv" src="a/logo.mp4" playsinline preload="auto"></video></div>
+<div class="ov" id="start"><div><h1 class="lh"><img src="a/logo_t.webp" width="900" height="511" alt="REN: The Stolen Wind"><span>رين والريح المسروقة</span></h1>
 <p>الريح كانت بتشيل ذكريات 12 عالم على بتلات الساكورا. أوكا حبستها عشان بنتها ماتنساهاش. رين صحي من غير ذاكرة، وصوت طفلة بيفكّره بوعد هو خانه.</p>
 <div id="stb"><button id="go1">ابدأ الحكاية</button><button id="go2" class="alt">شوف الانترو تاني</button><button id="go3" hidden>ملء الشاشة</button></div><p id="ios" hidden>على الأيفون: من زرار المشاركة اختار «إضافة إلى الشاشة الرئيسية»، واللعبة تفتح ملء الشاشة.</p>
 <div class="wl" id="wl"></div>
@@ -1637,11 +1646,14 @@ function bossAI(e,dt,dx,near,go){
 const dustAt=e=>burst(e.x+e.w/2,e.y+e.h,10,['#e8d3d9','#d9c79a','#c98a6a','#eaf8ff','#8d7cc0'][LVN]||wc().d,190);
 
 /* ---------- الرسم ---------- */
+/* التليفون بالطول؟ نلف اللعبة كلها 90 درجة: دايمًا بالعرض */
+let ROT=0;const CRS=matchMedia('(pointer:coarse)').matches,IW=()=>ROT?window['innerHeight']:window['innerWidth'],IH=()=>ROT?window['innerWidth']:window['innerHeight'],PX=e=>ROT?e['clientY']:e['clientX'],PY=e=>ROT?window['innerWidth']-e['clientX']:e['clientY'],RC=q=>{const b=q['getBoundingClientRect'](),w=window['innerWidth'];return ROT?{left:b.top,right:b.bottom,top:w-b.right,bottom:w-b.left}:b};
+const fit=()=>{const D=document.documentElement,c=D.classList;ROT=CRS&&window['innerHeight']>window['innerWidth']?1:0;const w=IW(),q=IH();c.toggle('rot',!!ROT);c.toggle('phl',CRS&&w>q*1.35&&q<560);c.toggle('mw7',w<=700);c.toggle('mh4',q<=460);c.toggle('tallw',q>w);D.style.setProperty('--vw',w/100+'px');D.style.setProperty('--vh',q/100+'px');D.style.setProperty('--W',w+'px');D.style.setProperty('--H',q+'px')};fit();
 let W,H,Z,VW,VH,off=0,TCH=0,PHL=0;
 const mk=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d',{willReadFrequently:true}),w,h);return c};
 const fz=(o,k)=>{const c=o[k];if(window.createImageBitmap&&c&&c.getContext)createImageBitmap(c).then(b=>{if(o[k]===c){o[k]=b;c.width=c.height=1}else b.close()},()=>0)};
 let LDT=0,QS=1,qT=0,qG=4,fN=false;
-function resize(){const d=Math.min(devicePixelRatio||1,2),k=Math.min(1,Math.sqrt(1.25e6*QS*QS/(innerWidth*innerHeight*d*d)));W=cv.width=innerWidth*d*k|0;H=cv.height=innerHeight*d*k|0;TCH=matchMedia('(pointer:coarse)').matches;PHL=TCH&&innerWidth>innerHeight*1.35&&innerHeight<560;Z=PHL?H/640:Math.min(H/720,W/(TCH?700:760));VW=W/Z;VH=H/Z;off=PHL?-88:Math.max(0,VH-720-(innerHeight>innerWidth?230:0));sky=null}
+function resize(){fit();const d=Math.min(devicePixelRatio||1,2),k=Math.min(1,Math.sqrt(1.25e6*QS*QS/(IW()*IH()*d*d)));W=cv.width=IW()*d*k|0;H=cv.height=IH()*d*k|0;TCH=matchMedia('(pointer:coarse)').matches;PHL=TCH&&IW()>IH()*1.35&&IH()<560;Z=PHL?H/640:Math.min(H/720,W/(TCH?700:760));VW=W/Z;VH=H/Z;off=PHL?-88:Math.max(0,VH-720-(IH()>IW()?230:0));sky=null}
 for(const t of[120,450,900])addEventListener('orientationchange',()=>setTimeout(()=>resize(),t));if(window.visualViewport)visualViewport.addEventListener('resize',()=>resize());
 let sky=null,stV=0;
 const ell=(c,x,y,a,b,r=0)=>{c.beginPath();c.ellipse(x,y,a,b,r,0,TAU);c.fill()};
@@ -2330,10 +2342,10 @@ function play(){audio();for(const i of['start','pz','end','fin'])$(i).hidden=tru
 function pause(){if(mode=='play'){mode='pause';$('say').classList.remove('on');$('pz').hidden=false;for(const k in IN)IN[k]=0;$('res').focus()}else if(mode=='pause')play()}
 /* ---------- جويستيك وزرارين ---------- */
 function joy(){const jz=$('jz'),jb=$('jb'),jk=$('jk');let id=null,ox=0,oy=0;const set=(k,v)=>{if(!!IN[k]!=!!v)press(k,v?1:0)},R0=52,
- mv=e=>{let x=e.clientX-ox,y=e.clientY-oy;const d=Math.hypot(x,y)||1,m=Math.min(d,R0);if(d>R0*1.5){ox+=x*(1-R0*1.5/d);oy+=y*(1-R0*1.5/d);place()}jk.style.transform=`translate(${x/d*m}px,${y/d*m}px)`;const ax=Math.abs(x),ay=Math.abs(y);set('l',x<-13&&ax>ay*.42);set('r',x>13&&ax>ay*.42);set('u',y<-24&&ay>ax*.62);set('d',y>24&&ay>ax*.62)},
- place=()=>{const b=jz.getBoundingClientRect();jb.style.left=ox-b.left+'px';jb.style.top=oy-b.top+'px'},
+ mv=e=>{let x=PX(e)-ox,y=PY(e)-oy;const d=Math.hypot(x,y)||1,m=Math.min(d,R0);if(d>R0*1.5){ox+=x*(1-R0*1.5/d);oy+=y*(1-R0*1.5/d);place()}jk.style.transform=`translate(${x/d*m}px,${y/d*m}px)`;const ax=Math.abs(x),ay=Math.abs(y);set('l',x<-13&&ax>ay*.42);set('r',x>13&&ax>ay*.42);set('u',y<-24&&ay>ax*.62);set('d',y>24&&ay>ax*.62)},
+ place=()=>{const b=RC(jz);jb.style.left=ox-b.left+'px';jb.style.top=oy-b.top+'px'},
  end=e=>{if(id==null||e.pointerId!=id)return;id=null;for(const k of'lrud')set(k,0);jk.style.transform='';jb.style.left=jb.style.top='';jb.classList.remove('p')};
- jz.onpointerdown=e=>{e.preventDefault();if(id!=null)return;id=e.pointerId;try{jz.setPointerCapture(id)}catch(_){}const b=jz.getBoundingClientRect();ox=clamp(e.clientX,b.left+50,b.right-40);oy=clamp(e.clientY,b.top+50,b.bottom-46);place();jb.classList.add('p');mv(e)};jz.onpointermove=e=>{if(e.pointerId==id)mv(e)};jz.onpointerup=jz.onpointercancel=end}
+ jz.onpointerdown=e=>{e.preventDefault();if(id!=null)return;id=e.pointerId;try{jz.setPointerCapture(id)}catch(_){}const b=RC(jz);ox=clamp(PX(e),b.left+50,b.right-40);oy=clamp(PY(e),b.top+50,b.bottom-46);place();jb.classList.add('p');mv(e)};jz.onpointermove=e=>{if(e.pointerId==id)mv(e)};jz.onpointerup=jz.onpointercancel=end}
 function power(){if(P.dead||P.ul||P.hm)return;if(P.pt>=C.petals)ultGo();else if(P.hp<C.hp&&P.pt>=C.healCost&&!P.heal&&P.sl<=0)P.heal=.55;else if(P.pt>=C.gustCost)gustGo();else say('اضرب الوحوش عشان تجمع بتلات',2)}
 const powT=()=>P.pt>=C.petals?'كسوف':P.hp<C.hp&&P.pt>=C.healCost?'علاج':P.pt>=C.gustCost?'عاصفة':'';
 function press(k,v){if(v&&!IN[k]&&mode=='play'){if(k=='j')Q.j=C.buffer;if(k=='a')Q.a=.16;if(k=='d')Q.s=.18;if(k=='l'||k=='r'){const s=k=='r'?1:-1;if(PN.tk==k&&T-PN.tt<.28&&P.on&&P.sl<=0&&!P.dead)sprGo(s);PN.tk=k;PN.tt=T}
@@ -2351,7 +2363,7 @@ for(const b of $('pad').querySelectorAll('button')){const k=b.dataset.k,up=()=>{
 joy();
 addEventListener('contextmenu',e=>e.preventDefault());
 let FIN=0;
-let goFull=()=>{};{const E=document.documentElement,top0=window.top===window,sa=navigator.standalone||matchMedia('(display-mode:standalone),(display-mode:fullscreen)').matches,ios=/iPhone|iPod/.test(navigator.userAgent),can=!!E.requestFullscreen&&document.fullscreenEnabled;goFull=()=>{if(can&&!document.fullscreenElement)E.requestFullscreen({navigationUI:'hide'}).then(()=>setTimeout(resize,200)).catch(()=>{})};if(can&&!sa&&matchMedia('(pointer:coarse)').matches){$('go3').hidden=false;$('go3').onclick=()=>document.fullscreenElement?document.exitFullscreen():goFull()}if(ios&&top0&&!sa)$('ios').hidden=false}
+let goFull=()=>{};window.__gf=()=>goFull();{const E=document.documentElement,top0=window.top===window,sa=navigator.standalone||matchMedia('(display-mode:standalone),(display-mode:fullscreen)').matches,ios=/iPhone|iPod/.test(navigator.userAgent),can=!!E.requestFullscreen&&document.fullscreenEnabled;goFull=()=>{if(can&&!document.fullscreenElement)E.requestFullscreen({navigationUI:'hide'}).then(()=>{try{const o=screen.orientation;o&&o.lock&&o.lock('landscape').catch(()=>{})}catch(e){}setTimeout(resize,250);setTimeout(resize,800)}).catch(()=>{})};if(can&&!sa&&matchMedia('(pointer:coarse)').matches){$('go3').hidden=false;$('go3').onclick=()=>document.fullscreenElement?document.exitFullscreen():goFull()}if(ios&&top0&&!sa)$('ios').hidden=false}
 function menu(){{let s=0,l=0;try{s=localStorage.getItem('pn_intro');LV.forEach((v,i)=>{if(localStorage.getItem(v.key)&&l==i)l=i+1})}catch(e){}l=Math.min(l,LV.length-1);$('go1').textContent=!s?'ابدأ الحكاية':l?`كمّل: ${LV[l].name}`:'العب';$('go1').onclick=()=>{if(matchMedia('(pointer:coarse)').matches)goFull();if(!s)PN.tale();else{load(l);play()}};$('go2').hidden=!s;$('go2').onclick=()=>PN.VF.start(()=>{load(0);mode='menu';menu();$('start').hidden=false})}const w=$('wl');w.textContent='';LV.forEach((v,i)=>{let b=null;try{b=JSON.parse(localStorage.getItem(v.key))}catch(e){}const q=document.createElement('button');q.append(`${i+1}. ${v.name}`);const s=document.createElement('small');s.textContent=b?'●'.repeat(b.n)+'○'.repeat(3-b.n):'○○○';s.setAttribute('aria-label',`${b?b.n:0} فوانيس من 3`);q.append(s);q.onclick=()=>{load(i);play()};w.append(q)})}
 menu();
 /* نهاية الحكاية: الهامس والاختيار */
@@ -2437,7 +2449,7 @@ return{start(f){audio();for(const i of['start','pz','end','fin','hud','pad'])$(i
 $('cskip').onclick=e=>{e.stopPropagation();VF.on?VF.stop():CN.stop()};$('cine').onclick=()=>VF.on?VF.tap():CN.next();addEventListener('keydown',e=>{if(VF.on){if(e.key=='Escape'){VF.stop();e.preventDefault()}return}if(!CN.on)return;if(e.key=='Escape'){CN.stop();e.preventDefault()}else if(e.key=='ArrowLeft'){CN.next();e.preventDefault()}});
 /* الانترو الفيلم: فيديو، ولو ماشتغلش بيرجع للانترو المرسوم */
 const VF=(()=>{const C=[[1.2, 6.2, "في قلب غابة محدش بيخرج منها… فيه عرش."], [8.9, 12, "مين هناك؟… قرّب. بقالي كتير مستني حد يسمعني."], [12.3, 16.2, "أنا رين. وكل اللي حصل للريح… بدأ بوعد أنا خنته."], [17.4, 22.7, "زمان كان فيه 12 عالم، وبينهم نهر ريح شايل ذكريات الناس على بتلات الساكورا."], [23.0, 27.6, "وأنا كنت المهندس اللي بيرسم سكة الريح."], [28.9, 33.3, "سومي، بنت أوكا حارسة الريح. كانت بتعتبرني عيلتها."], [33.7, 38.4, "بس كل ما تفتكر حاجة جديدة… كانت تنسى حاجة قديمة."], [39.6, 43.0, "لحد ما في يوم بصت لأمها… وماعرفتهاش."], [43.3, 47.3, "أوكا اترجّتني أحبس الريح. بنيت القفص… وقفلته."], [48.4, 53.2, "الريح وقفت. وذكريات سومي اتكسرت 12 حتة، واترمت في 12 عالم."], [54.93, 59.43, "صحيت من غير ذاكرة. وكل عالم بقى فيه حارس مسجون."], [71.03, 75.53, "كنت بجري، وأنط، وأطير… من عالم لعالم."], [89.03, 94.03, "أحل ألغاز الحرّاس، وأكسر الأقفاص، وأرجّع بتلات سومي."], [114.53, 120.03, "لحد ما وصلت لآخر عالم."], [122.5, 126.6, "وهناك، قدام القفص الكبير… أوكا كانت مستنياني."], [135.4, 142.0, "وهتختار: تحرر الريح وتنسى إنت مين؟ ولا تتحبس مكان سومي؟"], [144.43, 148.73, "أنا قاعد هنا من يومها… مستني حد يختار صح."], [149.53, 153.13, "قوم يا رين. الريح مستنياك."]],VS=[$('film'),$('film2')],OF=[0,54.03,122],NP=3;let v=VS[0],k=0,on=0,cb=null,cap='',lt=0,pt='';
-const coarse=matchMedia('(pointer:coarse)'),PT0=()=>coarse.matches&&innerHeight>innerWidth*1.2?'a/tall':'a/intro',oth=()=>v==VS[0]?VS[1]:VS[0];
+const coarse=matchMedia('(pointer:coarse)'),PT0=()=>coarse.matches&&IH()>IW()*1.2?'a/tall':'a/intro',oth=()=>v==VS[0]?VS[1]:VS[0];
 const say=s=>{if(s==cap)return;cap=s;const e=$('cap');e.classList.remove('on');if(s){e.textContent=s;e.classList.add('on')}};
 const end=()=>{on=0;clearTimeout(lt);for(const q of VS){q.pause();q.hidden=true;q.removeAttribute('src');q.load()}v=VS[0];$('fwait').hidden=true;$('cine').classList.remove('film');$('cine').hidden=true;cap='';$('cap').classList.remove('on')};
 const stop=()=>{if(!on)return;const f=cb;end();f&&f()},bad=()=>{if(!on)return;const f=cb;end();CN.start(f)};
@@ -2452,4 +2464,9 @@ const tale=()=>VF.start(()=>{try{localStorage.setItem('pn_intro','1')}catch(e){}
 return{CN,tale,VF}})();PN.CN=CN;PN.VF=VF;PN.tale=tale;
 try{const s=(localStorage.getItem('pn_cfg4')||'').split(':');if(CFG[+s[0]]&&s[1]==(Date.now()/864e5|0)){ci=+s[0];QS=CFG[ci][1];lq=!!CFG[ci][2];cDone=1;if(CFG[ci][0])setCPU(1)}}catch(e){}resize();load(0);requestAnimationFrame(frame);
 }
+
+{const $=i=>document.getElementById(i),CRS=matchMedia('(pointer:coarse)').matches,goFull=()=>window.__gf&&window.__gf(),PN=window.PN,L=$('lg'),v=$('lgv');let st=0,t0=0,to=0;const done=()=>{if(st==2)return;st=2;clearTimeout(to);L.classList.add('go');setTimeout(()=>{L.hidden=true;v.pause();v.removeAttribute('src');v.load()},600)},
+ go=()=>{to=setTimeout(done,9000);return v.play()};v.onplaying=()=>{if(!st){st=1;t0=performance.now();L.classList.add('on');clearTimeout(to);to=setTimeout(done,6500)}};v.onended=done;v.onerror=()=>{if(st!=2)done()};
+ const tap=()=>{if(CRS)goFull();if(st==1){if(performance.now()-t0>700)done()}else if(!st)go().catch(done)};L.onclick=tap;addEventListener('keydown',e=>{if(st==2)return;e.preventDefault();e.stopPropagation();tap()},true);
+ go().catch(()=>{clearTimeout(to);if(!st)$('lgt').hidden=false});PN.lg=()=>st}
 </script></body></html>
