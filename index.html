@@ -84,7 +84,7 @@ html.mw7 .ov{background:#241a45d6}
 html.mh4 .ov{align-items:start}html.mh4 .ov h1{font-size:32px}html.mh4 .ov p{margin-bottom:6px;font-size:14px}html.mh4 dl{font-size:13px;gap:0 12px;margin-bottom:8px}
 </style>
 <div id="cine" hidden><video id="film" class="fv" playsinline preload="none" hidden></video><video id="film2" class="fv" playsinline preload="none" hidden></video><p id="fwait" hidden>الفيلم بيحمّل…</p><p id="cap" aria-live="polite"></p><button id="cskip">تخطي</button></div>
-<div id="lg" role="button" tabindex="0" aria-label="ابدأ"><div id="lgt" hidden><img src="a/logo_e.webp" alt=""><b>اضغط في أي مكان</b></div><video id="lgv" src="a/logo.mp4" playsinline preload="auto"></video></div>
+<div id="lg" role="button" tabindex="0" aria-label="ابدأ"><div id="lgt" hidden><img src="a/logo_e.webp" alt=""><b>اضغط في أي مكان</b></div><video id="lgv" src="a/logo10.mp4" playsinline preload="auto"></video></div>
 <div class="ov" id="start"><div><h1 class="lh"><img src="a/logo_t.webp" width="900" height="511" alt="REN: The Stolen Wind"><span>رين والريح المسروقة</span></h1>
 <p>الريح كانت بتشيل ذكريات 12 عالم على بتلات الساكورا. أوكا حبستها عشان بنتها ماتنساهاش. رين صحي من غير ذاكرة، وصوت طفلة بيفكّره بوعد هو خانه.</p>
 <div id="stb"><button id="go1">ابدأ الحكاية</button><button id="go2" class="alt">شوف الانترو تاني</button><button id="go3" hidden>ملء الشاشة</button></div><p id="ios" hidden>على الأيفون: من زرار المشاركة اختار «إضافة إلى الشاشة الرئيسية»، واللعبة تفتح ملء الشاشة.</p>
@@ -2466,7 +2466,7 @@ try{const s=(localStorage.getItem('pn_cfg4')||'').split(':');if(CFG[+s[0]]&&s[1]
 }
 
 {const $=i=>document.getElementById(i),CRS=matchMedia('(pointer:coarse)').matches,goFull=()=>window.__gf&&window.__gf(),PN=window.PN,L=$('lg'),v=$('lgv');let st=0,t0=0,to=0;const done=()=>{if(st==2)return;st=2;clearTimeout(to);L.classList.add('go');setTimeout(()=>{L.hidden=true;v.pause();v.removeAttribute('src');v.load()},600)},
- go=()=>{to=setTimeout(done,9000);return v.play()};v.onplaying=()=>{if(!st){st=1;t0=performance.now();L.classList.add('on');clearTimeout(to);to=setTimeout(done,6500)}};v.onended=done;v.onerror=()=>{if(st!=2)done()};
+ go=()=>{to=setTimeout(done,9000);return v.play()};v.onplaying=()=>{if(!st){st=1;t0=performance.now();L.classList.add('on');clearTimeout(to);to=setTimeout(done,13000)}};v.onended=done;v.onerror=()=>{if(st!=2)done()};
  const tap=()=>{if(CRS)goFull();if(st==1){if(performance.now()-t0>700)done()}else if(!st)go().catch(done)};L.onclick=tap;addEventListener('keydown',e=>{if(st==2)return;e.preventDefault();e.stopPropagation();tap()},true);
  go().catch(()=>{clearTimeout(to);if(!st)$('lgt').hidden=false});PN.lg=()=>st}
 </script></body></html>
