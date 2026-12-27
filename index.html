@@ -2566,7 +2566,7 @@ UT.it={r:300,dr:70,z:1,s(q,dt,cx){if(q.g||P.dead||P.tr)return;const dx=cx-q.x,dy
  d(q){if(q.k=='b'){const a=art(q.g?'y_boxo':'y_box');if(!a.ok)return;if(!q.g)glow(q.x,q.y-36,74+Math.sin(T*3)*6,'#ffb84a','55');const w=84,h=w*a.im.naturalHeight/a.im.naturalWidth,p=q.g&&T-q.t0<.3?1+Math.sin((T-q.t0)*10.4)*.16:1;X.fillStyle='#0006';ell(X,q.x,q.y+1,44,6);X.translate(q.x,q.y+4);X.scale(2-p,p);X.drawImage(a.im,-w/2,-h,w,h);return}
   if(q.g)return;const y=q.y+Math.sin(T*2.6+q.x*.02)*4;if(q.k=='c'){const a=art('y_coin');if(!a.ok)return;const c=Math.cos(T*2.4+q.x*.013),s=Math.max(.14,Math.abs(c));glow(q.x,y,30,'#ffb84a','44');X.translate(q.x,y);if(s<.9){X.fillStyle='#7a4f14';ell(X,c>0?2.4:-2.4,0,16*s+1,16)}X.drawImage(a.im,-16*s,-16,32*s,32);return}
   const a=art('y_rose');if(!a.ok)return;const h=66,w=h*a.im.naturalWidth/a.im.naturalHeight;if(q.old)X.globalAlpha=.32;else{glow(q.x,y,66+Math.sin(T*3)*7,'#ff2d4d','88')}X.translate(q.x,y);X.rotate(Math.sin(T*1.5)*.12);X.drawImage(a.im,-w/2,-h/2,w,h);X.rotate(-Math.sin(T*1.5)*.12);if(!q.old)for(let i=0;i<4;i++){const u=(T*.5+i/4)%1;X.globalAlpha=Math.sin(u*Math.PI);X.fillStyle='#ffc2cc';ell(X,Math.sin(i*2.4+T)*26,18-u*62,2.2,2.2)}}};
-const PLC={};
+UT.itb={...UT.it,z:0};const PLC={};
 const placeIt=(n,f,e)=>{if(PLC[n])return PLC[n];const o=[],E=AR[0]-200,on=(l,x,y=GY,p=40)=>l.some(s=>s.y==y&&!s.ar&&x>s.x+p&&x<s.x+s.w-p),bz=[...BLADE,...LAVA,...BAR].map(q=>[q.x,q.w||60]).concat(HOT.map(z=>[z[0],z[1]]),[...JETS,...VENTS].map(q=>[q.x??q[0],60])),
   near=(l,x,g)=>l.some(q=>x>q.x-g&&x<q.x+(q.w||q.w0||0)+(q.dx||0)*(q.t=='ghost'?1:0)+g);
  const clr=(x,g=120)=>on(f.S,x)&&free(x-22,GY-150,44,146)&&!near(f.UU,x,g)&&!near(CG,x,90)&&!near(RSC,x,90)&&!LAMPS.some(l=>Math.abs(l-x)<70)&&!bz.some(b=>x>b[0]-g&&x<b[0]+b[1]+g)&&!o.some(q=>!q.ln&&Math.abs(q.x-x)<150);
@@ -2587,7 +2587,7 @@ const placeIt=(n,f,e)=>{if(PLC[n])return PLC[n];const o=[],E=AR[0]-200,on=(l,x,y
 const pairG=(f,e)=>{const land=(l,x,y)=>[-110,110,-140,140,-95,95].map(d=>x+d).find(z=>l.some(s=>s.y==y&&!s.ar&&z>s.x+16&&z<s.x+s.w-16))??x-110,tw=(l,o)=>l.push(...uInit([{t:'gx',m:'gate',up:1,tw:1,...o}])),F=f.UU.filter(q=>q.t=='gx'),B=e.UU.filter(q=>q.t=='gx');
  for(const q of F){if(q.hid){const b=B.filter(b=>b.sm&&b.x>q.x).sort((a,b)=>a.x-b.x)[0];if(b)b.src=q}else tw(e.UU,{x:q.tx,y:q.ty??GY,to:0,tx:land(f.S,q.x,q.y),ty:q.y})}
  for(const q of B)if(!q.sm)tw(f.UU,{x:q.tx,y:q.ty??GY,to:1,tx:land(e.S,q.x,q.y),ty:q.y})};
-const extras=()=>{RMS=0;RUN.c=0;const[f,e]=LNS;pairG(f,e);const w=BAG.W(LVN);for(const p of placeIt(LVN,f,e)){if(p.k=='c'&&w.i[p.id])continue;(p.ln?e:f).UU.push(...uInit([{t:'it',...p,g:p.k=='b'?w.b:p.k=='r'?+!!w.r[p.id]:0,old:p.k=='r'&&w.r[p.id],t0:-9}]))}
+const extras=()=>{RMS=0;RUN.c=0;const[f,e]=LNS;pairG(f,e);const w=BAG.W(LVN);for(const p of placeIt(LVN,f,e)){if(p.k=='c'&&w.i[p.id])continue;(p.ln?e:f).UU.push(...uInit([{t:p.k=='b'?'itb':'it',...p,g:p.k=='b'?w.b:p.k=='r'?+!!w.r[p.id]:0,old:p.k=='r'&&w.r[p.id],t0:-9}]))}
  if(BAG.has('heart'))P.hp=C.hp=7;if(BAG.has('bag'))P.pt=3};
 function draw(dt){
  DTT=dt;
