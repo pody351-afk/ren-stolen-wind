@@ -2431,7 +2431,8 @@ function envLoad(n){LGN++;if(EV){for(const l of EV.lay)freeC(l.im);freeC(EV.tk);
  const K=wants(n);evict();pickCPU();EPR=0;const G=LGN,all=()=>Object.values(I7).filter(a=>a.g===G),A=all(),g={n,...EN7[n]};for(const k of'wtcpgbk')g[k+'I']=art(k+n);
  EJ={G,A,K,g,jobs:null,t:0,warm:null}}
 
-function envTick(dt){if(ENW!=null){const n=ENW;ENW=null;envLoad(n);return}const J=EJ;if(!J)return;J.t+=dt;const core=J.K.map(k=>I7[k]);
+function envTick(dt){const t=performance.now();do{envStep(dt);dt=0;if(!EJ||ENW!=null||!EJ.jobs||EJ.err)break}while(performance.now()-t<10)}
+function envStep(dt){if(ENW!=null){const n=ENW;ENW=null;envLoad(n);return}const J=EJ;if(!J)return;J.t+=dt;const core=J.K.map(k=>I7[k]);
  if(core.some(a=>!a||a.bad)){J.err=1;return}
  const done=J.A.filter(a=>a.ok||a.bad).length;EPR=Math.max(EPR,done/J.A.length*.7);
  if(!J.jobs){if(!core.every(a=>a.ok)||!HI.complete||done<J.A.length&&J.t<20)return;J.jobs=envJobs(J.g);J.N=J.jobs.length;return}
