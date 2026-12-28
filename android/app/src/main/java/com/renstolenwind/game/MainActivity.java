@@ -24,6 +24,8 @@ public class MainActivity extends BridgeActivity {
         getBridge().getWebView().getSettings().setMediaPlaybackRequiresUserGesture(false);
         getBridge().getWebView().getSettings().setTextZoom(100);
         getBridge().getWebView().setOverScrollMode(android.view.View.OVER_SCROLL_NEVER);
+        ((android.view.View) getBridge().getWebView().getParent()).setBackgroundColor(0xFF050308);
+        getWindow().getDecorView().setBackgroundColor(0xFF050308);
         hideBars();
         // Back steps back inside the game; only the main menu leaves it.
         getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
