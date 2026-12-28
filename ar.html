@@ -1446,29 +1446,48 @@ const FX={slash:()=>{noise(.09,.4,4200);tone(1900,.11,.06,'triangle',3400);tone(
  lamp:()=>[440,659].forEach((f,i)=>tone(f,.6,.12,'sine',f,i*.12))};
 let pluck=3,beat=0;
 /* ---------- أصوات رين: مزيكا وضربات صاحب اللعبة ---------- */
-const SN=(()=>{const L={mu_menu:39.20968,mu_run:77.91937,mu_calm:57.64286,mu_boss:59.7,mu_dark:57.5},N=['ui','slash','kat','dash','hit','shock','wing','veil','poof','cage','chirp','reward','fury','stop','roar','win'],
- W=['run','run','calm','dark','run','calm','dark','run','run','calm','dark','boss'],RT=[1,1.03,1,1,.97,1.04,.96,1.05,.99,.96,1.04,1];
- const B={},raw={},M={};let mg,sg,cur=null,want='',st=0,n=0,bo=0,bp=0,md='',duck=1;const last={};
+const SN=(()=>{const L={"bg1": [0.0, 77.91937, 62.42955], "bg1f": [0.0, 52.02463], "bg2": [0.0, 31.992], "bg2f": [0.0, 26.66]},N=['ui','slash','kat','dash','hit','shock','wing','veil','poof','cage','chirp','reward','fury','stop','roar','win'],
+ /* حتت الجري: المزيكا بتسرّع فيها. 3 جري، 2 حماس */
+ Z=[[[21700,23000,2]],[[14050,16800,3],[18500,21300,3]],[[17000,20300,3]],[[20700,23000,2]],[[22150,24250,2]],[[11620,13800,3]],[[12300,14000,2]],[],[[11150,13600,3]],[],[[10450,12300,3]],[]];
+ const B={},raw={};let mg,sg,cur=null,n=0,bo=0,bp=0,md='';const last={};
  const get=k=>raw[k]=raw[k]||fetch('a/'+k+'.mp3').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).catch(()=>{delete raw[k];return null});
  const dec=b=>new Promise((y,x)=>{const p=A.decodeAudioData(b,y,x);p&&p.catch&&p.catch(x)});
  function init(){if(mg||!A)return;mg=A.createGain();mg.gain.value=0;mg.connect(master);sg=A.createGain();sg.gain.value=1;sg.connect(master);(async()=>{for(const k of N){const b=await get('s_'+k);delete raw['s_'+k];if(b)try{B[k]=await dec(b)}catch(e){}}})()}
  /* بترجّع 1 لو الصوت اشتغل، و0 لو لسه بيتحمّل عشان الصوت القديم يسد مكانه */
  function p(k,v=.5,r=1,dl=0,j=.06){if(!A||muted)return 1;const b=B[k];if(!b)return 0;const t=A.currentTime;if(!dl&&t-(last[k]||-9)<.045||n>16)return 1;if(!dl)last[k]=t;const s=A.createBufferSource(),g=A.createGain();s.buffer=b;s.playbackRate.value=r*(1+(Math.random()*2-1)*j);g.gain.value=v;s.connect(g).connect(sg);n++;s.onended=()=>{n--;g.disconnect()};s.start(t+dl);return 1}
+ let lp,I=1,br=0,lw=-1,wasR=0,lf=0;
+ /* مشغّل بيعرف هو فين في اللحن بالظبط، عشان ينقل للنسخة السريعة من نفس المكان */
+ function rAt(c,t){return c.r1==c.r0||t>=c.t1?c.r1:c.r0+(c.r1-c.r0)*(t-c.t0)/(c.t1-c.t0)}
+ function adv(c,t){if(t<=c.at)return;const m=Math.min(t,Math.max(c.at,c.t1));c.p+=(rAt(c,c.at)+rAt(c,m))/2*(m-c.at)+c.r1*(t-m);c.at=t;const[a,e]=L[c.k];while(c.p>=e)c.p-=e-a}
+ function rate(c,r){const t=A.currentTime;adv(c,t);const n=rAt(c,t);if(Math.abs(n-r)<.0005)return;const g=c.s.playbackRate;r=clamp(r,n-.012,n+.014);g.cancelScheduledValues(t);g.setValueAtTime(n,t);g.linearRampToValueAtTime(r,t+.2);c.r0=n;c.r1=r;c.t0=t;c.t1=t+.2}
  function drop(c,f){if(!c)return;const t=A.currentTime;c.g.gain.cancelScheduledValues(t);c.g.gain.setValueAtTime(c.g.gain.value,t);c.g.gain.linearRampToValueAtTime(0,t+f);try{c.s.stop(t+f+.05)}catch(e){}c.s.onended=()=>{c.g.disconnect();c.s.buffer=null}}
- async function song(k,r,f){const id=k+r;if(want==id)return;want=id;const me=++st;if(!k){drop(cur,f);cur=null;return}
-  if(cur&&cur.k==k){cur.s.playbackRate.setTargetAtTime(r,A.currentTime,.4);cur.id=id;return}
-  const b=await get(k);if(me!=st)return;if(!b){want='?';return}let q;try{q=await dec(b.slice(0))}catch(e){want='?';return}if(me!=st)return;
-  drop(cur,f);const s=A.createBufferSource(),g=A.createGain(),t=A.currentTime;s.buffer=q;s.loop=true;s.loopStart=.2;s.loopEnd=.2+L[k];s.playbackRate.value=r;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(1,t+f);s.connect(g).connect(mg);s.start(t,.2);cur={k,s,g,id}}
- function tick(){if(!A||document.hidden)return;init();
-  let k='',r=1,f=1.2,v=.9;const b=BOSS&&BOSS.on&&!BOSS.dead;
-  if(mode=='menu')k='mu_menu';
-  else if(mode=='play'||mode=='pause'){if(b){k=LVN==11?'mu_dark':'mu_boss';r=BOSS.p2?1.05:1;f=.35;v=1}else if(BOSS&&BOSS.dead&&LVN==11)k='mu_calm';else{k='mu_'+W[LVN];r=RT[LVN];v=.8;if(BOSS&&BOSS.x-P.x<3200)get(LVN==11?'mu_dark':'mu_boss')}if(mode=='pause')v*=.35}
-  else if(mode=='end'){k=$('fin').hidden?'mu_'+W[LVN]:'mu_calm';r=$('fin').hidden?RT[LVN]:1;v=$('fin').hidden?.45:.8}
+ const BF={},busy={};
+ async function load(k){if(BF[k]||busy[k])return;busy[k]=1;const b=await get(k);if(b)try{BF[k]=await dec(b.slice(0))}catch(e){}setTimeout(()=>{busy[k]=0},BF[k]?0:3000)}
+ function start(k,p,r,f){const b=BF[k];if(!b)return 0;drop(cur,f);const s=A.createBufferSource(),g=A.createGain(),t=A.currentTime,[a,e]=L[k];s.buffer=b;s.loop=true;s.loopStart=.2+a;s.loopEnd=.2+e;s.playbackRate.setValueAtTime(r,t);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(1,t+f);s.connect(g).connect(lp);s.start(t,.2+p);cur={k,s,g,p,at:t,r0:r,r1:r,t0:t,t1:t};return 1}
+ /* بيحسب المزيكا المفروض تبقى عاملة إزاي دلوقتي: 0 بطيئة، 1 عادية، 2 بتسخّن، 3 جري */
+ function mood(b){const x=P.x+15,E=AR[0];if(b)return 3;if(P.dead)return I;
+  if(AVA.some(a=>a.t>=0&&a.t<90)||CHS.some(c=>c.t>=0&&c.t<900)||LAVA.some(l=>l.k=='chase'&&l.t>=0&&l.t<90)||ALM>0)return 3;
+  if(BOSS.dead||x>E-620)return 0;
+  if(P.pz>0||UU.some(q=>q.t=='door'&&!PZ[q.id]&&x>q.x-820&&x<q.x+30))return 0;
+  const z=Z[LVN].find(z=>x>z[0]&&x<z[1]);if(z)return z[2];
+  const up=(a,d=750)=>x>a-d&&x<=a;if(Z[LVN].some(z=>up(z[0]))||AVA.some(a=>a.t<0&&up(a.x))||CHS.some(c=>c.t<0&&up(c.x))||LAVA.some(l=>l.k=='chase'&&l.t<0&&up(l.x)))return 2;
+  return 1}
+ function tick(){if(!A||document.hidden)return;init();if(!lp){lp=A.createBiquadFilter();lp.type='lowpass';lp.frequency.value=18000;lp.Q.value=.3;lp.connect(mg)}
+  const pl=mode=='play'||mode=='pause',on=pl||mode=='menu'||mode=='end',b=BOSS&&BOSS.on&&!BOSS.dead,k=LVN==11&&mode!='menu'?'bg2':'bg1',t=A.currentTime;let m=mode=='menu'?1:mode=='end'?0:pl&&EV&&ENW==null?mood(b):1,v=mode=='menu'?.85:mode=='end'?.5:[.62,.8,.88,1][m];if(mode=='pause')v*=.35;
+  if(lw!=LVN){lw=LVN;br=wasR=0}if(m<3&&wasR)br=t+5;if(m==3)br=0;wasR=m==3&&pl?1:0;if(m==1&&t<br)m=0;I=m;
   if(mode=='play'){if(b&&!bo)p('roar',.75,LVN==11?.8:1);if(b&&BOSS.p2&&!bp)p('roar',.8,.82)}bo=b?1:0;bp=b&&BOSS.p2?1:0;
   if(mode=='end'&&md!='end'&&$('fin').hidden)p('win',.8,1,.15,0);md=mode;
-  if(muted&&!cur){sg.gain.value=0;return}if(!muted||!k)song(k,r,f);sg.gain.setTargetAtTime(muted?0:1,A.currentTime,.03);mg.gain.setTargetAtTime(muted?0:v,A.currentTime,muted?.03:.5)}
+  if(muted&&!cur){sg.gain.value=0;return}sg.gain.setTargetAtTime(muted?0:1,t,.03);mg.gain.setTargetAtTime(muted||!on?0:v,t,muted?.03:.5);
+  if(!on){if(cur){drop(cur,.8);cur=null}return}if(muted&&cur){adv(cur,t);return}
+  for(const q in BF)if(q.slice(0,3)!=k&&(!cur||cur.k!=q))delete BF[q];load(k);if(pl)load(k+'f');
+  if(!cur||cur.k.slice(0,3)!=k){if(BF[k])start(k,0,1,cur?.9:.6);return}
+  adv(cur,t);const q=cur.k==k+'f';
+  if(m==3&&!q&&BF[k+'f']){let z=cur.p-(k=='bg2'?L.bg2[0]:0);if(z<0||z>=(L[k][2]||1e9))z=0;start(k+'f',z/1.2%L[k+'f'][1],1,.28);return}
+  if(m!=3&&q&&BF[k]){start(k,cur.p*1.2+(k=='bg2'?L.bg2[0]:0),1.0595,.7);return}
+  lf=[1500,18000,18000,18000][m];lp.frequency.setTargetAtTime(lf,t,m==3?.06:m?.5:1.1);
+  let c=q?1+(b?(BOSS.p2?.07:.02):.04):[.92,1,1.0595,1.0595][m];if(q&&!b)for(const h of CHS)if(h.t>=0&&h.t<900)c=1+.08*clamp((P.x-h.x)/(h.end-h.x),0,1);rate(cur,c)}
  setInterval(()=>{try{tick()}catch(e){}},200);
- return{p,tick,get s(){return[cur&&cur.k,want,Object.keys(B).length,n,mg?mg.gain.value:-1]},get B(){return B}}})();
+ return{p,tick,get s(){return[cur&&cur.k,I,Object.keys(B).length,n,mg?+mg.gain.value.toFixed(2):-1,cur?+rAt(cur,A.currentTime).toFixed(3):0,cur?+cur.p.toFixed(2):0,lp?lp.frequency.value|0:0,Object.keys(BF).join()]},get B(){return B}}})();
 {const O={...FX},g=(k,f)=>{FX[k]=(...a)=>{if(!f(...a))O[k]()}},p=SN.p;
  g('slash',()=>p('slash',.38,.84));
  g('jump',()=>p('wing',.26,1.3));
