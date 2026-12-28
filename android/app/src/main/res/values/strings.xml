@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">REN: The Stolen Wind</string>
+    <string name="title_activity_main">REN</string>
+    <string name="package_name">com.renstolenwind.game</string>
+    <string name="custom_url_scheme">com.renstolenwind.game</string>
+</resources>
