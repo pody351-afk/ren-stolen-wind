@@ -2439,17 +2439,17 @@ addEventListener('pointerdown',netRetry);addEventListener('keydown',netRetry);ad
 let PRE=-1;const preload=n=>{if(PRE==n||mode=='play'||navigator.connection&&navigator.connection.saveData)return;PRE=n;LGN++;for(const k of'wtcpgbk')art(k+n);renIm();evict()};
 /* ================= الجودة: درجات صغيرة، ومن غير تبديل لوحة الرسم وسط اللعب ================= */
 const QL=[[[1,0],[.86,0],[.74,1],[.62,1],[.52,1]],[[.72,0],[.62,1],[.52,1],[.44,1]]];
-let q30=0,ql=0,qF=[],qTm=0,qBad=0,qGood=0,qLock=0,qH=[],qFail=new Set,qCad=16.7;
+let q30=0,ql=0,qF=[],qTm=0,qBad=0,qGood=0,qLock=0,qH=[],qFail={},qSt=0,q3T=0,q3N=9e4,qCad=16.7;
 const qSet=i=>{ql=i;const q=QL[CPU?1:0][i];QS=q[0];lq=!!q[1];resize();BGc=null;try{localStorage.setItem('pn_q5',(CPU?1:0)+':'+i)}catch(e){}QT0()};
 function QT0(){qF.length=0;qTm=-1.2;qBad=0}
-function tuneF(t){const d=t-tl;tl=t;if(mode!='play'||document.hidden||!EV||d>400||q30){QT0();return}if((qTm+=d/1000)<0)return;qF.push(d);if(qF.length<100&&qTm<2.2)return;
+function tuneF(t){const d=t-tl;tl=t;if(q30&&t>q3T){q30=0;q3N*=2;QT0()}if(mode!='play'||document.hidden||!EV||d>400||q30){QT0();return}/* وقفة مفاجئة من الجهاز (إشعار، تطبيق تاني) مش دليل إن اللعبة تقيلة */if(d>120){if(++qSt<6){qF.length=0;qTm=-.6;return}}else qSt=0;if((qTm+=d/1000)<0)return;qF.push(d);if(qF.length<100&&qTm<2.2)return;
  const a=qF.slice().sort((x,y)=>x-y),m=a[a.length>>1],p9=a[a.length*.9|0],p1=a[a.length*.1|0];fps=1000/m;qF.length=0;qTm=0;if(m<qCad&&m>6)qCad=Math.max(6.9,m);
  const L=QL[CPU?1:0].length-1,slow=m>19.5||p9>30;
- if(slow&&!qLock){qGood=0;if(++qBad<2)return;qBad=0;qH.push([ql,m]);
+ if(slow&&!(t<qLock)){qGood=0;if(++qBad<2)return;qBad=0;qH.push([ql,m]);if(qH.length>6)qH.shift();
   /* نزّلنا درجتين والسرعة زي ما هي؟ يبقى الجهاز مقفول على 30 (توفير بطارية) أو العيب مش في الدقة */
-  const h=qH[qH.length-3];if(h&&m>h[1]*.93&&p9-p1<9){qLock=1;qSet(h[0]);return}
-  if(ql<L){qFail.add(ql);qSet(Math.min(L,ql+(m>30?2:1)))}else if(m>42){qLock=1;try{if(!localStorage.getItem('pn_flip')){localStorage.setItem('pn_flip','1');localStorage.setItem('pn_cpu',CPU?'0':'1');localStorage.removeItem('pn_q5')}}catch(e){}}else if(m<34)q30=1/* 30 ثابتة أنعم من 45 مهزوزة */}
- else if(!slow){qBad=0;if(m<17.6&&ql>0&&!qFail.has(ql-1)){if(++qGood>10){qGood=0;qSet(ql-1)}}}}
+  const h=qH[qH.length-3];if(h&&m<42&&m>h[1]*.93&&p9-p1<9){qLock=t+12e4;qH.length=0;qSet(h[0]);return}
+  if(ql<L){{const f=qFail[ql],w=f?f.w*2:9e4;qFail[ql]={w,t:t+w}}qSet(Math.min(L,ql+(m>30?2:1)))}else if(m>42){qLock=t+12e4;qH.length=0;try{if(!localStorage.getItem('pn_flip')){localStorage.setItem('pn_flip','1');localStorage.setItem('pn_cpu',CPU?'0':'1');localStorage.removeItem('pn_q5')}}catch(e){}}else if(m<34){q30=1;q3T=t+q3N}/* 30 ثابتة أنعم من 45 مهزوزة */}
+ else if(!slow){qBad=0;if(m<17.6&&ql>0&&!(qFail[ql-1]&&t<qFail[ql-1].t)){if(++qGood>10){qGood=0;qSet(ql-1)}}}}
 /* مرة واحدة في العمر وورا شاشة التحميل: كارت الشاشة ولا المعالج أسرع هنا؟ */
 let cpuT=0;function pickCPU(){if(cpuT)return;cpuT=1;let v=null,q=0;try{v=localStorage.getItem('pn_cpu');const s=(localStorage.getItem('pn_q5')||'').split(':');if(s[1])q=[+s[0],+s[1]]}catch(e){}
  if(v==null){let sw=0;try{const g=document.createElement('canvas').getContext('webgl'),e=g&&g.getExtension('WEBGL_debug_renderer_info');if(!g)sw=1;else if(e)sw=/swiftshader|llvmpipe|software|basic render/i.test(g.getParameter(e.UNMASKED_RENDERER_WEBGL))?1:0;if(g){const l=g.getExtension('WEBGL_lose_context');l&&l.loseContext()}}catch(e){}
