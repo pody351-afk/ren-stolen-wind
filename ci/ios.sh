@@ -13,4 +13,12 @@ for k in "Pro Max" "iPad Pro 13"; do
  xcrun simctl spawn $U log show --last 3m --predicate 'process == "App"' 2>/dev/null | grep -iE "error|fault|exception" | tail -20 > out/ilog_$n.txt
  xcrun simctl shutdown $U
 done
+U=$(xcrun simctl list devices available | grep "Pro Max" | tail -1 | grep -oE "[0-9A-F-]{36}")
+P=$(find "$A" -name en.html | head -1); python3 - "$P" ci/play.js <<'PY'
+import sys
+p,j=sys.argv[1:];h=open(p).read();k=h.rindex('</body>');open(p,'w').write(h[:k]+'<script>'+open(j).read()+'</script>'+h[k:])
+PY
+xcrun simctl boot $U; xcrun simctl bootstatus $U -b >/dev/null; xcrun simctl uninstall $U com.renstolenwind.game; xcrun simctl install $U "$A"; xcrun simctl launch $U com.renstolenwind.game
+sleep 14; for i in 1 2 3 4 5 6 7; do xcrun simctl io $U screenshot out/p_$i.png; sleep 9; done
+sleep 25; xcrun simctl io $U screenshot out/p_8.png
 true
