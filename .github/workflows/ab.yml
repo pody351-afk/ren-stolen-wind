@@ -1,34 +1,37 @@
-name: app
+name: ab
 on:
   push:
-    branches: [app]
+    branches: [abtest]
 permissions:
   contents: write
 jobs:
-  android:
+  t:
+    strategy:
+      fail-fast: false
+      matrix:
+        v: [24028f0, 993de38]
+        n: [1, 2, 3]
+    name: ${{ matrix.v }}-${{ matrix.n }}
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - run: cp ci/android.sh /tmp/a.sh && git checkout -q ${{ matrix.v }} && cp /tmp/a.sh ci/android.sh
       - uses: actions/setup-node@v4
         with: {node-version: 24}
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: 21}
       - run: npm ci && npx cap sync android
-      - run: |
-          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses >/dev/null || true
-          chmod +x gradlew && ./gradlew --no-daemon bundleRelease 2>&1 | tee ../b1.txt | tail -40
-          mkdir -p ../out && cp app/build/outputs/bundle/release/*.aab ../out/ren.aab
-          ./gradlew --no-daemon assembleRelease -Pdbg 2>&1 | tail -15
-          cp app/build/outputs/apk/release/*.apk ../out/ren-test.apk
-        shell: bash -eo pipefail {0}
+      - run: chmod +x gradlew && ./gradlew --no-daemon assembleRelease -Pdbg 2>&1 | tail -5; mkdir -p ../out; cp app/build/outputs/apk/release/*.apk ../out/ren-test.apk
         working-directory: android
       - run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          (while true; do echo "$(date +%T) $(free -m | sed -n 2p) qemu $(ps -eo rss,pcpu,stat,comm | grep qemu | tr -s ' ' | tr '\n' ' ')"; sleep 4; done > /tmp/host.txt 2>&1 &)
       - uses: reactivecircus/android-emulator-runner@v2
         continue-on-error: true
-        timeout-minutes: 18
+        timeout-minutes: 20
         with:
           api-level: 34
           arch: x86_64
@@ -41,29 +44,19 @@ jobs:
           emulator-options: -no-window -no-snapshot -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -camera-front none
           script: bash ci/android.sh
       - if: always()
-        uses: actions/upload-artifact@v4
-        with: {name: android, path: out}
-  ios:
-    runs-on: macos-15
-    timeout-minutes: 50
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: {node-version: 24}
-      - run: npm ci && npx cap sync ios
-      - run: bash ci/ios.sh
+        run: rm -f out/*.apk; cp /tmp/host.txt out/; sudo dmesg | tail -30 > out/dmesg.txt
       - if: always()
         uses: actions/upload-artifact@v4
-        with: {name: ios, path: out}
+        with: {name: "${{ matrix.v }}-${{ matrix.n }}", path: out}
+      - run: test "$(cat out/pid.txt)" != dead
   collect:
-    needs: [android, ios]
+    needs: [t]
     if: always()
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
-        with: {path: out}
+        with: {path: /tmp/o}
       - run: |
-          cd out && git init -q -b app-out && git add -A
-          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Build ${{ github.sha }}"
-          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} app-out
+          git checkout -q --orphan ab-out && git rm -rfq . && cp -r /tmp/o/* . && git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm out && git push -qf origin ab-out
