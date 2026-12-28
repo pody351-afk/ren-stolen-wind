@@ -9,7 +9,7 @@ sleep 14; s 1
 adb shell input tap 1200 300; sleep 4; adb shell input tap 1200 300; sleep 5; s 2
 adb shell input tap 1500 595; sleep 7; s 3
 adb shell input tap 2150 90; sleep 5; s 4
-adb shell input keyevent 4; sleep 3; adb shell input tap 420 420; sleep 4; s 5
+adb shell input keyevent 4; sleep 3; adb shell input tap 470 930; sleep 4; s 5
 adb shell input tap 1330 850; sleep 14; s 6
 adb shell input swipe 300 850 420 850 2500; s 7
 adb shell input tap 2100 850; s 8

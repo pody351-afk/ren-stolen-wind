@@ -1,13 +1,8 @@
 import SwiftUI
 import Capacitor
 
-/// Landscape only, no status bar, and the home bar needs two swipes so it does not interrupt play.
+/// Keeps the screen on while playing. Landscape and the hidden status bar are set in Info.plist and capacitor.config.json.
 class GameViewController: CAPBridgeViewController {
-    override var prefersStatusBarHidden: Bool { true }
-    override var prefersHomeIndicatorAutoHidden: Bool { false }
-    override var preferredScreenEdgesDeferringSystemGestures: UIRectEdge { .all }
-    override var supportedInterfaceOrientations: UIInterfaceOrientationMask { .landscape }
-
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         UIApplication.shared.isIdleTimerDisabled = true
