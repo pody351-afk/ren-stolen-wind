@@ -1,0 +1,40 @@
+12-28 21:54:55.773 I/ImeTracker( 1108): com.google.android.apps.nexuslauncher:69fb12b6: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-28 21:54:55.780 W/InputMethodManagerService(  537): Ignoring hideSoftInput of uid 10169 : com.android.internal.inputmethod.IInputMethodClient$Stub$Proxy@71cbea6
+12-28 21:54:55.780 I/ImeTracker(  537): com.google.android.apps.nexuslauncher:69fb12b6: onCancelled at PHASE_SERVER_CLIENT_FOCUSED
+12-28 21:54:55.790 I/ImeTracker( 1108): com.google.android.apps.nexuslauncher:92f91aa5: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-28 21:54:55.793 W/InputMethodManagerService(  537): Ignoring hideSoftInput of uid 10169 : com.android.internal.inputmethod.IInputMethodClient$Stub$Proxy@a622494
+12-28 21:54:55.793 I/ImeTracker(  537): com.google.android.apps.nexuslauncher:92f91aa5: onCancelled at PHASE_SERVER_CLIENT_FOCUSED
+12-28 21:54:55.794 I/AiAiStatsd( 1754): Successfully logged feature usage for VISUAL_CORTEX.
+12-28 21:54:55.797 W/BcSmartspaceCard( 1108): No title view to update
+12-28 21:54:55.797 I/BcSmartspaceCard( 1108): setFormattedContentDescription: text=null, iconDescription=null, contentDescription=null
+12-28 21:54:55.807 D/MainContentCaptureSession( 1108): Destroying session (ctx=com.google.android.apps.nexuslauncher.NexusLauncherActivity@5835787, id=-1212927394) with 0 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false]
+12-28 21:54:55.808 D/TISBindHelper( 1108): TIS service connected
+12-28 21:54:55.808 D/b/254119092( 1108): Set mActivity=com.google.android.apps.nexuslauncher.NexusLauncherActivity@7956949
+12-28 21:54:55.808 D/b/254119092( 1108): mActivity and mContext agree taskbarIsPresent=false
+12-28 21:54:55.809 D/MainContentCaptureSession( 1108): handleScheduleFlush(act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=1 (WAITING_FOR_SERVER), disabled=false], reason=FORCE_FLUSH): not a timeout reason because mDirectServiceInterface is not ready yet
+12-28 21:54:55.811 I/ActivityTaskManager(  537): Activity reported stop, but no longer stopping: ActivityRecord{f3609bf u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} STOPPED
+12-28 21:54:56.407 E/TaskPersister(  537): File error accessing recents directory (directory doesn't exist?).
+12-28 21:54:57.025 D/EGL_emulation( 5774): app_time_stats: avg=529.31ms min=69.23ms max=1357.45ms count=3
+12-28 21:54:57.035 I/Choreographer( 5774): Skipped 66 frames!  The application may be doing too much work on its main thread.
+12-28 21:54:57.077 I/OpenGLRenderer( 5774): Davey! duration=1127ms; Flags=0, FrameTimelineVsyncId=8398, IntendedVsync=187039242208, Vsync=187039242208, InputEventId=0, HandleInputStart=187039455742, AnimationStart=187039456263, PerformTraversalsStart=187039635739, DrawStart=187039658893, FrameDeadline=187055908874, FrameInterval=187039452677, FrameStartTime=16666666, SyncQueued=187040584835, SyncStart=187040599977, IssueDrawCommandsStart=187040659686, SwapBuffers=188134256246, FrameCompleted=188166528961, DequeueBufferDuration=5799, QueueBufferDuration=292974, GpuCompleted=188166231360, SwapBuffersCompleted=188166528961, DisplayPresentTime=0, CommandSubmissionCompleted=188134256246, 
+12-28 21:54:57.179 D/StatusBarIconController(  880): ignoring old pipeline callback because the new wifi icon is enabled
+12-28 21:54:57.216 I/OpenGLRenderer( 5774): Davey! duration=1176ms; Flags=0, FrameTimelineVsyncId=8412, IntendedVsync=187072575540, Vsync=188172575496, InputEventId=0, HandleInputStart=188176257759, AnimationStart=188176258359, PerformTraversalsStart=188178104601, DrawStart=188178132923, FrameDeadline=188255908826, FrameInterval=188175777377, FrameStartTime=16666666, SyncQueued=188178303035, SyncStart=188222829500, IssueDrawCommandsStart=188222858723, SwapBuffers=188228732698, FrameCompleted=188293399223, DequeueBufferDuration=2985, QueueBufferDuration=124675, GpuCompleted=188293399223, SwapBuffersCompleted=188286606322, DisplayPresentTime=0, CommandSubmissionCompleted=188228732698, 
+12-28 21:54:57.218 D/StatusBarIconController(  880): ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-28 21:54:58.074 D/EGL_emulation( 5774): app_time_stats: avg=74.80ms min=41.16ms max=181.77ms count=13
+12-28 21:54:58.248 D/WifiNl80211Manager(  537): Scan result ready event
+12-28 21:54:58.248 D/WifiNative(  537): Scan result ready event
+12-28 21:54:58.942 W/healthd (    0): battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+12-28 21:54:59.107 D/EGL_emulation( 5774): app_time_stats: avg=70.00ms min=41.88ms max=160.35ms count=14
+12-28 21:55:00.035 I/AiAiEcho( 1754): Predicting[0]: 
+12-28 21:55:00.036 I/AiAiEcho( 1754): EchoTargets: 
+12-28 21:55:00.036 I/AiAiEcho( 1754): Filtered by AiAi flag check: 
+12-28 21:55:00.036 I/AiAiEcho( 1754): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-28 21:55:00.036 I/AiAiEcho( 1754): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-28 21:55:00.036 W/PageIndicator(  880): Total number of pages invalid: 0. Assuming 1 page.
+12-28 21:55:00.114 D/EGL_emulation( 5774): app_time_stats: avg=73.88ms min=40.36ms max=162.88ms count=13
+12-28 21:55:00.120 D/EGL_emulation(  880): app_time_stats: avg=1145.95ms min=11.41ms max=4547.57ms count=5
+12-28 21:55:00.236 I/ndroid.systemui(  880): Background concurrent copying GC freed 234532(11MB) AllocSpace objects, 14(392KB) LOS objects, 49% free, 17MB/35MB, paused 27us,34us total 179.587ms
+12-28 21:55:00.290 I/DropBoxManagerService(  537): add tag=system_app_strictmode isTagEnabled=true flags=0x2
+12-28 21:55:00.670 D/ProfileInstaller( 5774): Installing profile for com.renstolenwind.game
+12-28 21:55:01.386 D/EGL_emulation( 5774): app_time_stats: avg=136.97ms min=44.06ms max=577.33ms count=9
+12-28 21:55:01.391 I/Choreographer( 5774): Skipped 34 frames!  The application may be doing too much work on its main thread.

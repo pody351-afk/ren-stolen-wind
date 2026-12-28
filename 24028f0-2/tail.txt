@@ -1,0 +1,40 @@
+12-28 21:56:52.225 D/ActivityManager(  536): sync unfroze 3700 com.android.camera2 for 19
+12-28 21:56:52.225 D/ActivityManager(  536): sync unfroze 3730 com.android.dynsystem for 19
+12-28 21:56:52.227 D/ActivityManager(  536): sync unfroze 1314 com.google.android.cellbroadcastreceiver for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 2717 com.android.imsserviceentitlement for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 3759 com.android.dynsystem:dynsystem for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 2953 com.android.externalstorage for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 2368 com.android.providers.calendar for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 4357 com.android.emergency for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 4413 com.google.android.healthconnect.controller for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 3238 com.google.android.documentsui for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 3958 com.google.android.rkpdapp for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 4831 com.google.android.webview for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 2310 com.google.android.partnersetup for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 2030 android.process.media for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 4003 com.google.android.configupdater for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 4398 com.google.android.marvin.talkback for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 4087 com.google.android.projection.gearhead:shared for 19
+12-28 21:56:52.228 D/ActivityManager(  536): sync unfroze 1739 com.google.process.gapps for 19
+12-28 21:56:52.229 D/ActivityManager(  536): sync unfroze 3001 com.google.android.tts for 19
+12-28 21:56:52.229 D/ActivityManager(  536): sync unfroze 2326 com.google.android.contacts for 19
+12-28 21:56:52.230 D/ActivityManager(  536): sync unfroze 1559 android.process.acore for 19
+12-28 21:56:52.230 D/ActivityManager(  536): sync unfroze 1783 com.google.android.apps.youtube.music for 19
+12-28 21:56:52.230 D/ActivityManager(  536): sync unfroze 873 com.google.android.permissioncontroller for 19
+12-28 21:56:52.230 D/ActivityManager(  536): sync unfroze 2282 com.google.android.as.oss for 19
+12-28 21:56:52.230 D/ActivityManager(  536): sync unfroze 2661 com.google.android.apps.wallpaper for 19
+12-28 21:56:52.230 D/ActivityManager(  536): sync unfroze 2918 com.android.chrome for 19
+12-28 21:56:52.230 D/ActivityManager(  536): sync unfroze 3045 com.google.android.webview:webview_service for 19
+12-28 21:56:52.230 D/ActivityManager(  536): sync unfroze 1094 com.android.settings for 19
+12-28 21:56:52.230 D/ActivityManager(  536): sync unfroze 5758 com.google.android.webview:webview_apk for 19
+12-28 21:56:52.231 D/ActivityManager(  536): sync unfroze 5335 com.google.android.gms.ui for 19
+12-28 21:56:52.231 D/ActivityManager(  536): sync unfroze 3372 com.google.android.gms.unstable for 19
+12-28 21:56:52.231 D/ActivityManager(  536): sync unfroze 4919 com.google.android.settings.intelligence for 19
+12-28 21:56:52.231 D/ActivityManager(  536): sync unfroze 1755 com.google.process.gservices for 19
+12-28 21:56:52.231 D/ActivityManager(  536): sync unfroze 5187 com.google.android.gms for 19
+12-28 21:56:52.246 W/viceentitlement( 2717): Suspending all threads took: 17.175ms
+12-28 21:56:52.307 D/AudioFlinger(  410): mixer(0x702cd0f2d930) throttle end: throttle time(5)
+12-28 21:56:52.359 W/.googlesdksetup( 1816): Cleared Reference was only reachable from finalizer (only reported once)
+12-28 21:56:52.362 I/stolenwind.game( 5671): Explicit concurrent copying GC freed 26614(1323KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 3553KB/7106KB, paused 43us,11us total 12.519ms
+12-28 21:56:52.399 D/ActivityManager(  536): freezer override set to false
+12-28 21:56:52.499 I/GMS_MM_Logger( 5335): Memory Metric Logging not allowed. Stopping.

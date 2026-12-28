@@ -1,0 +1,30 @@
+[   12.001236] audit: type=1400 audit(1798494530.972:11): apparmor="STATUS" operation="profile_load" profile="unconfined" name="buildah" pid=842 comm="apparmor_parser"
+[   13.515500] 8021q: 802.1Q VLAN Support v1.8
+[   13.594822] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[   13.594994] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[   13.595113] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[   13.595581] faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+[   13.595587] cfg80211: failed to load regulatory.db
+[   15.858852] systemd-fstab-generator[1070]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   16.161703] EXT4-fs (dm-0): resizing filesystem from 19370235 to 39031035 blocks
+[   16.457582] EXT4-fs (dm-0): resized filesystem to 39031035
+[   16.466401] ephemeral0: Can't lookup blockdev
+[   16.507388] systemd-fstab-generator[1153]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   16.899074] ephemeral0: Can't lookup blockdev
+[   17.131656] kauditd_printk_skb: 175 callbacks suppressed
+[   17.131659] audit: type=1400 audit(1798494536.102:187): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/journal/socket" pid=1347 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[   17.132204] audit: type=1400 audit(1798494536.103:188): apparmor="DENIED" operation="capable" class="cap" profile="systemd-detect-virt" pid=1347 comm="systemd-detect-" capability=38  capname="perfmon"
+[   17.132245] audit: type=1400 audit(1798494536.103:189): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/notify" pid=1347 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[   17.133484] audit: type=1400 audit(1798494536.104:190): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="rsyslogd" pid=1282 comm="apparmor_parser"
+[   17.186669] loop2: detected capacity change from 0 to 8
+[   17.489365] audit: type=1400 audit(1798494536.460:191): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1496 comm="apparmor_parser"
+[   17.513783] nvme nvme0: using unchecked data buffer
+[   18.021882] NET: Registered PF_QIPCRTR protocol family
+[   21.324598] systemd-fstab-generator[1759]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   21.563410] zram: Added device: zram0
+[   21.575197] zram0: detected capacity change from 0 to 6291456
+[   21.579405] Adding 3145724k swap on /dev/zram0.  Priority:-1 extents:1 across:3145724k SS
+[   25.146604] audit: type=1400 audit(1798494545.380:192): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1904 comm="apparmor_parser"
+[   25.376715] Initializing XFRM netlink socket
+[   25.429103] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[   85.800788] /proc/cgroups lists only v1 controllers, use cgroup.controllers of root cgroup for v2 info

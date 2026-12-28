@@ -1,0 +1,40 @@
+12-28 21:57:35.322 V/NFC     ( 4898): this device does not have NFC support
+12-28 21:57:35.322 W/TapAndPay( 4898): NfcAdapter is null while obtaining CardEmulation instance. [CONTEXT service_id=79 ]
+12-28 21:57:35.322 W/TapAndPay( 4898): java.lang.NullPointerException: NfcAdapter is null
+12-28 21:57:35.322 W/TapAndPay( 4898): 	at android.nfc.cardemulation.CardEmulation.getInstance(CardEmulation.java:152)
+12-28 21:57:35.322 W/TapAndPay( 4898): 	at cdoy.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-28 21:57:35.322 W/TapAndPay( 4898): 	at com.google.android.gms.tapandpay.hce.task.TapAndPayAidRegistrationTaskOperation.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-28 21:57:35.322 W/TapAndPay( 4898): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-28 21:57:35.322 W/TapAndPay( 4898): 	at avzs.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-28 21:57:35.322 W/TapAndPay( 4898): 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-28 21:57:35.322 W/TapAndPay( 4898): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-28 21:57:35.322 W/TapAndPay( 4898): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-28 21:57:35.322 W/TapAndPay( 4898): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-28 21:57:35.322 W/TapAndPay( 4898): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-28 21:57:35.322 W/TapAndPay( 4898): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-28 21:57:35.322 W/TapAndPay( 4898): 	at java.lang.Thread.run(Thread.java:1012)
+12-28 21:57:35.324 I/MediaApplication( 1704): PhotoPickerSettingsActivity is now disabled.
+12-28 21:57:35.324 I/TranscodeHelper( 1704): Empty transcode compat stale
+12-28 21:57:35.324 I/TranscodeHelper( 1704): Parsed 0 packages from resource
+12-28 21:57:35.325 I/TranscodeHelper( 1704): Parsed 8 packages from device config
+12-28 21:57:35.329 I/PackageWatchdog(  531): Syncing health check requests for packages: {}
+12-28 21:57:35.329 I/ExplicitHealthCheckController(  531): Service not ready to get health check supported packages. Binding...
+12-28 21:57:35.332 I/ExplicitHealthCheckController(  531): Explicit health check service is bound
+12-28 21:57:35.335 I/ExplicitHealthCheckController(  531): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-28 21:57:35.335 I/ExplicitHealthCheckController(  531): Service initialized, syncing requests
+12-28 21:57:35.336 I/PackageWatchdog(  531): Syncing health check requests for packages: {}
+12-28 21:57:35.336 D/ExplicitHealthCheckController(  531): Getting health check supported packages
+12-28 21:57:35.336 I/ExplicitHealthCheckController(  531): Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-28 21:57:35.336 D/PackageWatchdog(  531): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-28 21:57:35.336 D/ExplicitHealthCheckController(  531): Getting health check requested packages
+12-28 21:57:35.336 I/ExplicitHealthCheckController(  531): Explicit health check requested packages []
+12-28 21:57:35.336 I/ExplicitHealthCheckController(  531): No more health check requests, unbinding...
+12-28 21:57:35.337 I/ExplicitHealthCheckController(  531): Explicit health check service is unbound
+12-28 21:57:35.337 I/PackageWatchdog(  531): Syncing state, reason: observing new packages
+12-28 21:57:35.337 I/PackageWatchdog(  531): Syncing health check requests for packages: {}
+12-28 21:57:35.337 I/ExplicitHealthCheckController(  531): Service not ready to get health check supported packages. Binding...
+12-28 21:57:35.337 D/PackageWatchdog(  531): rescue-party-observer added the following packages to monitor [android]
+12-28 21:57:35.337 I/PackageWatchdog(  531): Syncing state, reason: updated observers
+12-28 21:57:35.345 D/ActivityManager(  531): freezer override set to false
+12-28 21:57:35.356 I/PackageWatchdog(  531): Not pruning observers, elapsed time: 0ms
+12-28 21:57:35.364 W/.googlesdksetup( 1882): Cleared Reference was only reachable from finalizer (only reported once)

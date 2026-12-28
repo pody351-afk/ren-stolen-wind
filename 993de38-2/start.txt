@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.renstolenwind.game/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.renstolenwind.game/.MainActivity
+TotalTime: 2049
+WaitTime: 2055
+Complete

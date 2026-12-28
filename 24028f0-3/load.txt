@@ -1,0 +1,130 @@
+21:52:41 16.75 3.65 1.19 44/2070 2996 Mem:             3922        3575         346           5          15 
+21:52:46 17.73 4.07 1.34 38/2133 3589 Mem:             3922        3658         263          11          21 
+21:52:52 20.00 4.77 1.58 56/2184 3891 Mem:             3922        3705         216          11          26 
+21:52:57 22.56 5.56 1.85 23/2360 4311 Mem:             3922        3651         270          12          30 
+21:53:02 23.00 5.93 1.99 11/2468 4529 Mem:             3922        3577         344          13          33 
+21:53:07 22.52 6.11 2.08 4/2426 4643 Mem:             3922        3605         317          13          36 
+21:53:12 20.79 6.03 2.07 19/2424 4695 Mem:             3922        3625         296          13          38 
+21:53:17 19.93 6.09 2.11 6/2478 4905 Mem:             3922        3707         215          14          44 
+21:53:22 20.25 6.39 2.23 3/2492 5246 Mem:             3922        3708         213          13          48 
+21:53:27 19.03 6.37 2.25 2/2437 5270 Mem:             3922        3606         315          13          48 
+21:53:32 17.75 6.31 2.25 3/2455 5394 Mem:             3922        3591         330          13          50 
+21:53:37 16.57 6.26 2.25 10/2432 5456 Mem:             3922        3678         243          14          53 
+21:53:43 15.32 6.17 2.25 1/2407 5477 Mem:             3922        3683         238          14          54 
+21:53:48 14.09 6.07 2.24 1/2341 5486 Mem:             3922        3657         264          14          54 
+21:53:53 13.04 5.98 2.23 1/2355 5528 Mem:             3922        3616         305          14          54 
+21:53:58 12.00 5.88 2.22 1/2324 5536 Mem:             3922        3610         312          14          54 
+21:54:03 11.04 5.78 2.20 1/2315 5545 Mem:             3922        3610         311          14          54 
+21:54:08 10.15 5.69 2.19 1/2314 5564 Mem:             3922        3612         310          14          54 
+21:54:13 9.34 5.59 2.18 1/2303 5572 Mem:             3922        3612         310          14          54 
+21:54:18 8.59 5.50 2.17 1/2301 5584 Mem:             3922        3612         310          14          54 
+21:54:23 7.98 5.43 2.16 1/2321 5662 Mem:             3922        3603         319          15          56 
+21:54:28 7.34 5.33 2.15 2/2319 5671 Mem:             3922        3606         315          15          56 
+21:54:33 6.76 5.25 2.14 1/2337 5709 Mem:             3922        3618         303          15          57 
+21:54:38 6.21 5.16 2.13 1/2303 5716 Mem:             3922        3618         303          15          57 
+21:54:43 5.72 5.07 2.11 1/2308 5736 Mem:             3922        3618         303          15          57 
+21:54:48 5.26 4.99 2.10 1/2298 5743 Mem:             3922        3619         303          15          57 
+21:54:53 4.84 4.91 2.09 1/2297 5751 Mem:             3922        3610         312          15          57 
+21:54:58 4.45 4.82 2.08 1/2258 5758 Mem:             3922        3610         312          15          57 
+21:55:03 4.09 4.74 2.07 1/2257 5765 Mem:             3922        3610         311          15          57 
+21:55:08 3.77 4.66 2.06 1/2257 5772 Mem:             3922        3609         312          15          57 
+21:55:13 3.46 4.59 2.05 1/2257 5792 Mem:             3922        3609         312          15          57 
+21:55:18 3.19 4.51 2.03 1/2262 5813 Mem:             3922        3609         312          15          57 
+21:55:23 2.93 4.43 2.02 1/2254 5828 Mem:             3922        3610         311          15          57 
+21:55:28 2.86 4.39 2.02 9/2361 5985 Mem:             3922        3660         261          19          58 
+21:55:33 
+21:55:46 
+21:55:59 
+21:56:12 error: closed 
+21:56:21 adb: device 'emulator-5554' not found 
+21:56:26 adb: device 'emulator-5554' not found 
+21:56:31 adb: device 'emulator-5554' not found 
+21:56:36 adb: device 'emulator-5554' not found 
+21:56:41 adb: device 'emulator-5554' not found 
+21:56:46 adb: device 'emulator-5554' not found 
+21:56:51 adb: device 'emulator-5554' not found 
+21:56:56 adb: device 'emulator-5554' not found 
+21:57:01 adb: device 'emulator-5554' not found 
+21:57:06 * daemon not running; starting now at tcp:5037 * daemon started successfully adb: device 'emulator-5554' not found 
+21:57:11 adb: device 'emulator-5554' not found 
+21:57:16 adb: device 'emulator-5554' not found 
+21:57:21 adb: device 'emulator-5554' not found 
+21:57:26 adb: device 'emulator-5554' not found 
+21:57:31 adb: device 'emulator-5554' not found 
+21:57:36 adb: device 'emulator-5554' not found 
+21:57:41 adb: device 'emulator-5554' not found 
+21:57:46 adb: device 'emulator-5554' not found 
+21:57:51 adb: device 'emulator-5554' not found 
+21:57:56 adb: device 'emulator-5554' not found 
+21:58:01 adb: device 'emulator-5554' not found 
+21:58:06 adb: device 'emulator-5554' not found 
+21:58:11 adb: device 'emulator-5554' not found 
+21:58:16 adb: device 'emulator-5554' not found 
+21:58:21 adb: device 'emulator-5554' not found 
+21:58:26 adb: device 'emulator-5554' not found 
+21:58:31 adb: device 'emulator-5554' not found 
+21:58:36 adb: device 'emulator-5554' not found 
+21:58:41 adb: device 'emulator-5554' not found 
+21:58:46 adb: device 'emulator-5554' not found 
+21:58:51 adb: device 'emulator-5554' not found 
+21:58:56 adb: device 'emulator-5554' not found 
+21:59:01 adb: device 'emulator-5554' not found 
+21:59:06 adb: device 'emulator-5554' not found 
+21:59:11 adb: device 'emulator-5554' not found 
+21:59:16 adb: device 'emulator-5554' not found 
+21:59:21 adb: device 'emulator-5554' not found 
+21:59:26 adb: device 'emulator-5554' not found 
+21:59:31 adb: device 'emulator-5554' not found 
+21:59:36 adb: device 'emulator-5554' not found 
+21:59:41 adb: device 'emulator-5554' not found 
+21:59:46 adb: device 'emulator-5554' not found 
+21:59:51 adb: device 'emulator-5554' not found 
+21:59:56 adb: device 'emulator-5554' not found 
+22:00:01 adb: device 'emulator-5554' not found 
+22:00:06 adb: device 'emulator-5554' not found 
+22:00:11 adb: device 'emulator-5554' not found 
+22:00:16 adb: device 'emulator-5554' not found 
+22:00:21 adb: device 'emulator-5554' not found 
+22:00:26 adb: device 'emulator-5554' not found 
+22:00:31 adb: device 'emulator-5554' not found 
+22:00:36 adb: device 'emulator-5554' not found 
+22:00:41 adb: device 'emulator-5554' not found 
+22:00:46 adb: device 'emulator-5554' not found 
+22:00:51 adb: device 'emulator-5554' not found 
+22:00:56 adb: device 'emulator-5554' not found 
+22:01:01 adb: device 'emulator-5554' not found 
+22:01:06 adb: device 'emulator-5554' not found 
+22:01:11 adb: device 'emulator-5554' not found 
+22:01:16 adb: device 'emulator-5554' not found 
+22:01:21 adb: device 'emulator-5554' not found 
+22:01:26 adb: device 'emulator-5554' not found 
+22:01:32 adb: device 'emulator-5554' not found 
+22:01:37 adb: device 'emulator-5554' not found 
+22:01:42 adb: device 'emulator-5554' not found 
+22:01:47 adb: device 'emulator-5554' not found 
+22:01:52 adb: device 'emulator-5554' not found 
+22:01:57 adb: device 'emulator-5554' not found 
+22:02:02 adb: device 'emulator-5554' not found 
+22:02:07 adb: device 'emulator-5554' not found 
+22:02:12 adb: device 'emulator-5554' not found 
+22:02:17 adb: device 'emulator-5554' not found 
+22:02:22 adb: device 'emulator-5554' not found 
+22:02:27 adb: device 'emulator-5554' not found 
+22:02:32 adb: device 'emulator-5554' not found 
+22:02:37 adb: device 'emulator-5554' not found 
+22:02:42 adb: device 'emulator-5554' not found 
+22:02:47 adb: device 'emulator-5554' not found 
+22:02:52 adb: device 'emulator-5554' not found 
+22:02:57 adb: device 'emulator-5554' not found 
+22:03:02 adb: device 'emulator-5554' not found 
+22:03:07 adb: device 'emulator-5554' not found 
+22:03:12 adb: device 'emulator-5554' not found 
+22:03:17 adb: device 'emulator-5554' not found 
+22:03:22 adb: device 'emulator-5554' not found 
+22:03:27 adb: device 'emulator-5554' not found 
+22:03:32 adb: device 'emulator-5554' not found 
+22:03:37 adb: device 'emulator-5554' not found 
+22:03:42 adb: device 'emulator-5554' not found 
+22:03:47 adb: device 'emulator-5554' not found 
+22:03:52 adb: device 'emulator-5554' not found 
+22:03:57 adb: device 'emulator-5554' not found 

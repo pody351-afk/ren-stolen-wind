@@ -1,0 +1,40 @@
+12-28 21:56:57.422 D/ActivityManager(  537): sync unfroze 3654 com.android.dynsystem for 19
+12-28 21:56:57.422 D/ActivityManager(  537): sync unfroze 2753 com.android.carrierdefaultapp for 19
+12-28 21:56:57.422 D/ActivityManager(  537): sync unfroze 3706 com.android.dynsystem:dynsystem for 19
+12-28 21:56:57.425 D/ActivityManager(  537): sync unfroze 3006 com.android.imsserviceentitlement for 19
+12-28 21:56:57.425 D/ActivityManager(  537): sync unfroze 1353 com.google.android.cellbroadcastreceiver for 19
+12-28 21:56:57.425 D/ActivityManager(  537): sync unfroze 3198 com.android.externalstorage for 19
+12-28 21:56:57.425 D/ActivityManager(  537): sync unfroze 2193 com.android.providers.calendar for 19
+12-28 21:56:57.425 D/ActivityManager(  537): sync unfroze 3310 com.google.android.documentsui for 19
+12-28 21:56:57.425 D/ActivityManager(  537): sync unfroze 4273 com.android.emergency for 19
+12-28 21:56:57.425 D/ActivityManager(  537): sync unfroze 4289 com.google.android.healthconnect.controller for 19
+12-28 21:56:57.425 D/ActivityManager(  537): sync unfroze 3808 com.google.android.rkpdapp for 19
+12-28 21:56:57.425 D/ActivityManager(  537): sync unfroze 1995 com.google.android.partnersetup for 19
+12-28 21:56:57.425 D/ActivityManager(  537): sync unfroze 2059 android.process.media for 19
+12-28 21:56:57.425 D/ActivityManager(  537): sync unfroze 3930 com.google.android.configupdater for 19
+12-28 21:56:57.431 D/ActivityManager(  537): sync unfroze 2134 com.google.process.gapps for 19
+12-28 21:56:57.431 D/ActivityManager(  537): sync unfroze 1099 com.android.settings for 19
+12-28 21:56:57.431 D/ActivityManager(  537): sync unfroze 5212 com.google.android.webview for 19
+12-28 21:56:57.431 D/ActivityManager(  537): sync unfroze 4303 com.google.android.marvin.talkback for 19
+12-28 21:56:57.431 D/ActivityManager(  537): sync unfroze 3973 com.google.android.projection.gearhead:shared for 19
+12-28 21:56:57.431 D/ActivityManager(  537): sync unfroze 2742 com.google.android.tts for 19
+12-28 21:56:57.431 D/ActivityManager(  537): sync unfroze 2199 com.google.android.contacts for 19
+12-28 21:56:57.431 D/ActivityManager(  537): sync unfroze 1691 android.process.acore for 19
+12-28 21:56:57.431 D/ActivityManager(  537): sync unfroze 884 com.google.android.permissioncontroller for 19
+12-28 21:56:57.431 D/ActivityManager(  537): sync unfroze 3048 com.google.android.apps.wallpaper for 19
+12-28 21:56:57.432 D/ActivityManager(  537): sync unfroze 2289 com.google.android.as.oss for 19
+12-28 21:56:57.432 D/ActivityManager(  537): sync unfroze 1676 com.google.process.gservices for 19
+12-28 21:56:57.434 D/ActivityManager(  537): sync unfroze 1809 com.google.android.apps.youtube.music for 19
+12-28 21:56:57.434 D/ActivityManager(  537): sync unfroze 4684 com.google.android.settings.intelligence for 19
+12-28 21:56:57.434 D/ActivityManager(  537): sync unfroze 2805 com.android.chrome for 19
+12-28 21:56:57.434 D/ActivityManager(  537): sync unfroze 2998 com.google.android.webview:webview_service for 19
+12-28 21:56:57.434 D/ActivityManager(  537): sync unfroze 5551 com.google.android.webview:webview_apk for 19
+12-28 21:56:57.434 D/ActivityManager(  537): sync unfroze 2904 com.google.android.gms.unstable for 19
+12-28 21:56:57.434 D/ActivityManager(  537): sync unfroze 5048 com.google.android.gms.ui for 19
+12-28 21:56:57.495 W/.googlesdksetup( 1851): Cleared Reference was only reachable from finalizer (only reported once)
+12-28 21:56:57.502 I/GMS_MM_Logger( 2904): Memory Metric Logging not allowed. Stopping.
+12-28 21:56:57.553 I/stolenwind.game( 5471): Explicit concurrent copying GC freed 27082(1322KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 3585KB/7170KB, paused 68us,11us total 17.728ms
+12-28 21:56:57.566 D/AudioFlinger(  411): mixer(0x76dbaaddc930) throttle end: throttle time(30)
+12-28 21:56:57.584 D/ActivityManager(  537): freezer override set to false
+12-28 21:56:57.653 D/AudioFlinger(  411): mixer(0x76dbaaddc930) throttle end: throttle time(7)
+12-28 21:56:57.665 I/GMS_MM_Logger( 5048): Memory Metric Logging not allowed. Stopping.

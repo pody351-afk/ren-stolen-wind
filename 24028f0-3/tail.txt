@@ -1,0 +1,40 @@
+12-28 21:55:26.116 D/ContentCaptureManager( 1148): updateWindowAttributes(): window flags=-2137980672
+12-28 21:55:26.118 I/ImeTracker( 1148): com.google.android.apps.nexuslauncher:c9e9f742: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-28 21:55:26.119 W/InputMethodManagerService(  537): Ignoring hideSoftInput of uid 10169 : com.android.internal.inputmethod.IInputMethodClient$Stub$Proxy@940e792
+12-28 21:55:26.120 I/ImeTracker(  537): com.google.android.apps.nexuslauncher:c9e9f742: onCancelled at PHASE_SERVER_CLIENT_FOCUSED
+12-28 21:55:26.120 I/AiAiStatsd( 1716): Successfully logged feature usage for VISUAL_CORTEX.
+12-28 21:55:26.124 I/ImeTracker( 1148): com.google.android.apps.nexuslauncher:12e016ae: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-28 21:55:26.127 W/InputMethodManagerService(  537): Ignoring hideSoftInput of uid 10169 : com.android.internal.inputmethod.IInputMethodClient$Stub$Proxy@92ce560
+12-28 21:55:26.127 I/ImeTracker(  537): com.google.android.apps.nexuslauncher:12e016ae: onCancelled at PHASE_SERVER_CLIENT_FOCUSED
+12-28 21:55:26.134 W/BcSmartspaceCard( 1148): No title view to update
+12-28 21:55:26.134 I/BcSmartspaceCard( 1148): setFormattedContentDescription: text=null, iconDescription=null, contentDescription=null
+12-28 21:55:26.143 D/TISBindHelper( 1148): TIS service connected
+12-28 21:55:26.144 D/b/254119092( 1148): Set mActivity=com.google.android.apps.nexuslauncher.NexusLauncherActivity@b6e385f
+12-28 21:55:26.144 D/b/254119092( 1148): mActivity and mContext agree taskbarIsPresent=false
+12-28 21:55:26.145 I/ActivityTaskManager(  537): Activity reported stop, but no longer stopping: ActivityRecord{d26d9af u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} STOPPED
+12-28 21:55:26.698 E/TaskPersister(  537): File error accessing recents directory (directory doesn't exist?).
+12-28 21:55:27.424 I/NetworkScheduler.Stats( 4943): Task com.google.android.gms/com.google.android.gms.icing.indexapi.OneoffRebuildIndexService started execution. cause:4 exec_start_elapsed_seconds: 211 [CONTEXT service_id=218 ]
+12-28 21:55:27.432 D/BoundBrokerSvc( 5020): onBind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-28 21:55:27.433 D/BoundBrokerSvc( 5020): Loading bound service for intent: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-28 21:55:27.441 I/NetworkScheduler.Stats( 4943): Task com.google.android.gms/com.google.android.gms.icing.indexapi.OneoffRebuildIndexService finished executing. cause:4 result: 1 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 211 [CONTEXT service_id=218 ]
+12-28 21:55:27.552 I/netd    (  347): tetherGetStats() -> {[]} <0.54ms>
+12-28 21:55:27.557 I/netd    (  347): bandwidthSetGlobalAlert(2097152) <0.13ms>
+12-28 21:55:27.561 I/netd    (  347): bandwidthRemoveInterfaceQuota(eth0) <0.67ms>
+12-28 21:55:27.562 I/netd    (  347): bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.78ms>
+12-28 21:55:27.565 I/netd    (  347): bandwidthRemoveInterfaceQuota(eth0) <0.49ms>
+12-28 21:55:27.566 I/netd    (  347): bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.75ms>
+12-28 21:55:27.569 D/NetworkStatsObservers(  537): Unregistering RequestInfo from pid/uid:537/1000(android) for DataUsageRequest [ requestId=9, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3348174 ] accessLevel:3
+12-28 21:55:27.569 D/NetworkStatsObservers(  537): Registering observer for RequestInfo from pid/uid:537/1000(android) for DataUsageRequest [ requestId=10, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3335239 ] accessLevel:3
+12-28 21:55:27.602 I/netd    (  347): tetherGetStats() -> {[]} <0.35ms>
+12-28 21:55:28.082 D/EGL_emulation( 5838): app_time_stats: avg=800.36ms min=69.33ms max=2055.36ms count=3
+12-28 21:55:28.087 I/Choreographer( 5838): Skipped 107 frames!  The application may be doing too much work on its main thread.
+12-28 21:55:28.149 I/OpenGLRenderer( 5838): Davey! duration=1834ms; Flags=0, FrameTimelineVsyncId=8005, IntendedVsync=210102570929, Vsync=210102570929, InputEventId=0, HandleInputStart=210102742201, AnimationStart=210102742411, PerformTraversalsStart=210103067167, DrawStart=210103096943, FrameDeadline=210119237595, FrameInterval=210102739997, FrameStartTime=16666666, SyncQueued=210104767759, SyncStart=210104827277, IssueDrawCommandsStart=210104860358, SwapBuffers=211886774722, FrameCompleted=211937343680, DequeueBufferDuration=3706, QueueBufferDuration=308236, GpuCompleted=211937343680, SwapBuffersCompleted=211931265841, DisplayPresentTime=0, CommandSubmissionCompleted=211886774722, 
+12-28 21:55:28.324 I/OpenGLRenderer( 5838): Davey! duration=1896ms; Flags=0, FrameTimelineVsyncId=8019, IntendedVsync=210135904261, Vsync=211919237523, InputEventId=0, HandleInputStart=211936461685, AnimationStart=211936462286, PerformTraversalsStart=211937787288, DrawStart=211937818736, FrameDeadline=212019237519, FrameInterval=211935390216, FrameStartTime=16666666, SyncQueued=211937994033, SyncStart=212000081554, IssueDrawCommandsStart=212009060022, SwapBuffers=212023862374, FrameCompleted=212094710682, DequeueBufferDuration=3305, QueueBufferDuration=457062, GpuCompleted=212094710682, SwapBuffersCompleted=212087570153, DisplayPresentTime=0, CommandSubmissionCompleted=212023862374, 
+12-28 21:55:29.145 D/EGL_emulation( 5838): app_time_stats: avg=73.63ms min=52.71ms max=94.50ms count=11
+12-28 21:55:29.633 D/ActivityManager(  537): freezing 3057 com.android.chrome
+12-28 21:55:30.224 D/EGL_emulation( 5838): app_time_stats: avg=85.73ms min=50.34ms max=185.53ms count=11
+12-28 21:55:30.439 D/ProfileInstaller( 5838): Installing profile for com.renstolenwind.game
+12-28 21:55:31.299 D/EGL_emulation( 5838): app_time_stats: avg=60.07ms min=43.89ms max=91.20ms count=13
+12-28 21:55:32.049 D/StatusBarIconController(  877): ignoring old pipeline callback because the new wifi icon is enabled
+12-28 21:55:32.301 D/EGL_emulation( 5838): app_time_stats: avg=93.12ms min=45.25ms max=299.76ms count=9
+12-28 21:55:32.496 D/ActivityManager(  537): freezing 3768 com.google.android.rkpdapp

@@ -1,0 +1,30 @@
+[   11.683476] Initializing XFRM netlink socket
+[   11.691072] systemd-fstab-generator[1863]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   11.709979] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[   12.031382] systemd-fstab-generator[2029]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   12.328398] Adding 3145724k swap on /swapfile.  Priority:-1 extents:4 across:67854332k 
+[   14.761991] workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 7 times, consider switching to WQ_UNBOUND
+[   49.038181] hv_balloon: Max. dynamic memory size: 16384 MB
+[   55.202066] hv_netvsc 0022481d-5a8b-0022-481d-5a8b0022481d eth0: VF slot 1 added
+[   55.204112] hv_pci e0a7bb60-278e-498d-b6cb-e955818a3faf: PCI VMBus probing: Using version 0x10004
+[   55.206650] hv_pci e0a7bb60-278e-498d-b6cb-e955818a3faf: PCI host bridge to bus 278e:00
+[   55.206656] pci_bus 278e:00: root bus resource [mem 0xfc0000000-0xfc00fffff window]
+[   55.206663] pci_bus 278e:00: No busn resource found for root bus, will use [bus 00-ff]
+[   55.215034] pci 278e:00:02.0: [15b3:1016] type 00 class 0x020000 PCIe Endpoint
+[   55.221701] pci 278e:00:02.0: BAR 0 [mem 0xfc0000000-0xfc00fffff 64bit pref]
+[   55.223141] pci 278e:00:02.0: enabling Extended Tags
+[   55.238371] pci 278e:00:02.0: 0.000 Gb/s available PCIe bandwidth, limited by Unknown x0 link at 278e:00:02.0 (capable of 63.008 Gb/s with 8.0 GT/s PCIe x8 link)
+[   55.249512] pci_bus 278e:00: busn_res: [bus 00-ff] end is updated to 00
+[   55.249527] pci 278e:00:02.0: BAR 0 [mem 0xfc0000000-0xfc00fffff 64bit pref]: assigned
+[   55.642632] mlx5_core 278e:00:02.0: enabling device (0000 -> 0002)
+[   55.646275] mlx5_core 278e:00:02.0: firmware version: 14.30.5032
+[   55.800917] mlx5_core 278e:00:02.0: Flow counters bulk query buffer size increased, bulk_query_len(8)
+[   55.973020] hv_netvsc 0022481d-5a8b-0022-481d-5a8b0022481d eth0: VF registering: eth1
+[   55.973076] mlx5_core 278e:00:02.0 eth1: joined to eth0
+[   55.974461] mlx5_core 278e:00:02.0: MLX5E: StrdRq(0) RqSz(1024) StrdSz(256) RxCqeCmprss(0 basic)
+[   56.011887] mlx5_core 278e:00:02.0 enP10126s1: renamed from eth1
+[   56.183701] mlx5_core 278e:00:02.0 enP10126s1: Link up
+[   56.210694] hv_netvsc 0022481d-5a8b-0022-481d-5a8b0022481d eth0: Data path switched to VF: enP10126s1
+[   56.218368] MACsec IEEE 802.1AE
+[   64.605359] /proc/cgroups lists only v1 controllers, use cgroup.controllers of root cgroup for v2 info
+[  184.950837] kvm: kvm [3335]: vcpu0, guest rIP: 0xffffffffafa03a51 Unhandled WRMSR(0xc0010007) = 0xffff

@@ -1,0 +1,120 @@
+12-28 21:53:05.977 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:05.985 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:05.997 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.007 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.022 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.183 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.200 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.207 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.224 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.241 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.250 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.258 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.308 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.331 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.358 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.370 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.387 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.401 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.416 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.422 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.434 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.445 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.454 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.457 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.461 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.467 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.471 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.475 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.479 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.484 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.489 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.497 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.504 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.511 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.522 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.530 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.541 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.547 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.553 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.558 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.567 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.578 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.583 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.590 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.596 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.602 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.608 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.613 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.620 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.630 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.638 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.644 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.651 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.660 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.666 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.673 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.678 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.683 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.687 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.712 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.726 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.741 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.770 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:06.778 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:09.740 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:09.747 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:09.756 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:09.805 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:09.829 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:09.848 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:09.859 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:09.917 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:09.936 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:09.971 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:10.008 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:10.013 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:10.026 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:10.052 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:10.062 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:10.088 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:10.097 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:10.102 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:10.126 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:10.134 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:11.221 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:11.269 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:11.338 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:11.350 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:11.364 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:11.381 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:11.391 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.186 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.210 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.230 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.255 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.272 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.276 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.288 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.329 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.341 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.353 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.409 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.419 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.430 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.452 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.459 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.470 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.476 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:53:14.497 I/NamespaceManager( 5109): Package com.google.android.crashrecovery name not found! Using module version.
+12-28 21:54:44.372 I/ActivityManager(  536): Start proc 5719:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.renstolenwind.game/org.chromium.content.app.SandboxedProcessService0:0}
+12-28 21:54:44.520 I/cr_WebViewApkApp( 5719): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-28 21:54:44.918 W/chromium( 5671): [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-28 21:54:44.995 I/ActivityManager(  536): Start proc 5758:com.google.android.webview:webview_apk/u0a134 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-28 21:54:45.055 D/Capacitor( 5671): Starting BridgeActivity
+12-28 21:54:45.461 W/cr_AWNetworkFetcherTask( 5758): 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-28 21:54:51.599 I/MediaFocusControl(  536): requestAudioFocus() from uid/pid 10192/5671 AA=USAGE_MEDIA/CONTENT_TYPE_UNKNOWN clientId=android.media.AudioManager@3c904a4org.chromium.content.browser.AudioFocusDelegate@6d9220d callingPack=com.renstolenwind.game req=1 flags=0x0 sdk=37
+12-28 21:54:52.197 I/MediaFocusControl(  536): abandonAudioFocus() from uid/pid 10192/5671 clientId=android.media.AudioManager@3c904a4org.chromium.content.browser.AudioFocusDelegate@6d9220d
+12-28 21:55:12.852 I/chromium( 5719): [INFO:audio_latency.cc(179)] audioHardwareBufferSize = 4360
+12-28 21:55:13.327 I/MediaFocusControl(  536): requestAudioFocus() from uid/pid 10192/5671 AA=USAGE_MEDIA/CONTENT_TYPE_UNKNOWN clientId=android.media.AudioManager@3c904a4org.chromium.content.browser.AudioFocusDelegate@6d9220d callingPack=com.renstolenwind.game req=1 flags=0x0 sdk=37
+12-28 21:55:20.019 I/MediaFocusControl(  536): abandonAudioFocus() from uid/pid 10192/5671 clientId=android.media.AudioManager@3c904a4org.chromium.content.browser.AudioFocusDelegate@6d9220d

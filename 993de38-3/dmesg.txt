@@ -1,0 +1,30 @@
+[    5.449870] faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+[    5.449875] cfg80211: failed to load regulatory.db
+[    7.318333] hv_netvsc 7c1e5294-fabd-7c1e-5294-fabd7c1e5294 eth0: Data path switched from VF: enP36764s1
+[    7.346368] mlx5_core 8f9c:00:02.0 mlx5_0: Port: 1 Link DOWN
+[    7.950554] mlx5_core 8f9c:00:02.0 enP36764s1: Link up
+[    7.968009] hv_netvsc 7c1e5294-fabd-7c1e-5294-fabd7c1e5294 eth0: Data path switched to VF: enP36764s1
+[    7.968551] mlx5_core 8f9c:00:02.0 mlx5_0: Port: 1 Link ACTIVE
+[    8.748420] EXT4-fs (nvme0n1p1): resizing filesystem from 19370235 to 39031035 blocks
+[    9.719475] EXT4-fs (nvme0n1p1): resized filesystem to 39031035
+[    9.775240] ephemeral0: Can't lookup blockdev
+[    9.828144] systemd-fstab-generator[860]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   10.545644] ephemeral0: Can't lookup blockdev
+[   10.745828] kauditd_printk_skb: 175 callbacks suppressed
+[   10.745833] audit: type=1400 audit(1798494519.899:186): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/journal/socket" pid=1138 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[   10.745867] audit: type=1400 audit(1798494519.899:187): apparmor="DENIED" operation="capable" class="cap" profile="systemd-detect-virt" pid=1138 comm="systemd-detect-" capability=38  capname="perfmon"
+[   10.745931] audit: type=1400 audit(1798494519.899:188): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/notify" pid=1138 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[   10.753854] audit: type=1400 audit(1798494519.907:189): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="rsyslogd" pid=1032 comm="apparmor_parser"
+[   10.961498] loop0: detected capacity change from 0 to 8
+[   10.976960] block nvme0n1: No UUID available providing old NGUID
+[   11.213361] NET: Registered PF_QIPCRTR protocol family
+[   11.333487] audit: type=1400 audit(1798494520.487:190): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1297 comm="apparmor_parser"
+[   11.864399] audit: type=1400 audit(1798494521.017:191): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1481 comm="apparmor_parser"
+[   12.122233] systemd-fstab-generator[1679]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   12.137438] Initializing XFRM netlink socket
+[   12.153876] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[   12.417001] systemd-fstab-generator[1841]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   12.673007] Adding 3145724k swap on /swapfile.  Priority:-1 extents:4 across:67854332k SS
+[   48.856222] hv_balloon: Max. dynamic memory size: 16384 MB
+[   86.205964] /proc/cgroups lists only v1 controllers, use cgroup.controllers of root cgroup for v2 info
+[  206.870848] kvm: kvm [3141]: vcpu0, guest rIP: 0xffffffff8b003a51 Unhandled WRMSR(0xc0010007) = 0xffff

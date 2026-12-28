@@ -1,0 +1,40 @@
+12-28 21:54:24.536 I/FontLog ( 4677): Pulling font file for id = 4, cache size = 4 [CONTEXT service_id=132 ]
+12-28 21:54:24.541 I/SQLiteConnectionPool( 4677): The connection pool for /data/user/0/com.google.android.gms/databases/metadata.db has been closed but there are still 1 connections in use.  They will be closed as they are released back to the pool.
+12-28 21:54:24.542 W/FontLog ( 4677): Error updating last accessed time for {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false}. [CONTEXT service_id=132 ]
+12-28 21:54:24.542 W/FontLog ( 4677): java.lang.IllegalStateException: Cannot perform this operation because the connection pool has been closed.
+12-28 21:54:24.542 W/FontLog ( 4677): 	at android.database.sqlite.SQLiteConnectionPool.throwIfClosedLocked(SQLiteConnectionPool.java:1096)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at android.database.sqlite.SQLiteConnectionPool.waitForConnection(SQLiteConnectionPool.java:787)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at android.database.sqlite.SQLiteConnectionPool.acquireConnection(SQLiteConnectionPool.java:392)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at android.database.sqlite.SQLiteSession.acquireConnection(SQLiteSession.java:896)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at android.database.sqlite.SQLiteSession.prepare(SQLiteSession.java:588)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at android.database.sqlite.SQLiteProgram.<init>(SQLiteProgram.java:62)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at android.database.sqlite.SQLiteStatement.<init>(SQLiteStatement.java:34)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at android.database.sqlite.SQLiteDatabase.executeSql(SQLiteDatabase.java:2088)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at android.database.sqlite.SQLiteDatabase.execSQL(SQLiteDatabase.java:2066)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at anyn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-28 21:54:24.542 W/FontLog ( 4677): 	at java.lang.Thread.run(Thread.java:1012)
+12-28 21:54:24.728 D/StatusBarIconController(  876): ignoring old pipeline callback because the new wifi icon is enabled
+12-28 21:54:24.740 I/netd    (  350): tetherGetStats() -> {[]} <0.35ms>
+12-28 21:54:24.744 I/netd    (  350): bandwidthSetGlobalAlert(2097152) <0.14ms>
+12-28 21:54:24.746 I/netd    (  350): bandwidthRemoveInterfaceQuota(eth0) <0.52ms>
+12-28 21:54:24.746 I/netd    (  350): bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.56ms>
+12-28 21:54:24.761 D/NetworkStatsObservers(  537): Registering observer for RequestInfo from pid/uid:537/1000(android) for DataUsageRequest [ requestId=7, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3430799 ] accessLevel:3
+12-28 21:54:24.764 D/NetworkStatsObservers(  537): Unregistering RequestInfo from pid/uid:537/1000(android) for DataUsageRequest [ requestId=6, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3437347 ] accessLevel:3
+12-28 21:54:24.784 I/netd    (  350): tetherGetStats() -> {[]} <0.22ms>
+12-28 21:54:24.784 I/DropBoxManagerService(  537): add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-28 21:54:24.785 I/DropBoxManagerService(  537): add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-28 21:54:25.566 D/EGL_emulation( 5228): app_time_stats: avg=727.22ms min=100.26ms max=1904.03ms count=3
+12-28 21:54:25.598 I/Choreographer( 5228): Skipped 88 frames!  The application may be doing too much work on its main thread.
+12-28 21:54:25.599 I/OpenGLRenderer( 5228): Davey! duration=1483ms; Flags=0, FrameTimelineVsyncId=5128, IntendedVsync=150871144500, Vsync=150871144500, InputEventId=0, HandleInputStart=150871269373, AnimationStart=150871269966, PerformTraversalsStart=150871513389, DrawStart=150871543429, FrameDeadline=150887811166, FrameInterval=150871266891, FrameStartTime=16666666, SyncQueued=150874724592, SyncStart=150874914143, IssueDrawCommandsStart=150874953163, SwapBuffers=152318988997, FrameCompleted=152355206865, DequeueBufferDuration=3575, QueueBufferDuration=165974, GpuCompleted=152355206865, SwapBuffersCompleted=152346064129, DisplayPresentTime=11884174510797, CommandSubmissionCompleted=152318988997, 
+12-28 21:54:26.053 I/OpenGLRenderer( 5228): Davey! duration=1838ms; Flags=0, FrameTimelineVsyncId=5142, IntendedVsync=150904477832, Vsync=152371144440, InputEventId=0, HandleInputStart=152381722121, AnimationStart=152381723157, PerformTraversalsStart=152387542311, DrawStart=152387575217, FrameDeadline=152454477770, FrameInterval=152378048027, FrameStartTime=16666666, SyncQueued=152387764656, SyncStart=152409877950, IssueDrawCommandsStart=152409913782, SwapBuffers=152749965042, FrameCompleted=152765016322, DequeueBufferDuration=3707, QueueBufferDuration=420914, GpuCompleted=152764956419, SwapBuffersCompleted=152765016322, DisplayPresentTime=12936441498563, CommandSubmissionCompleted=152749965042, 
+12-28 21:54:26.624 D/EGL_emulation( 5228): app_time_stats: avg=103.35ms min=49.12ms max=355.20ms count=10
+12-28 21:54:27.303 D/OomAdjuster(  537): Not killing cached processes
+12-28 21:54:27.669 D/EGL_emulation( 5228): app_time_stats: avg=60.51ms min=38.23ms max=133.27ms count=15
+12-28 21:54:27.732 D/StatusBarIconController(  876): ignoring old pipeline callback because the new wifi icon is enabled
+12-28 21:54:28.645 D/ProfileInstaller( 5228): Installing profile for com.renstolenwind.game
+12-28 21:54:28.682 D/EGL_emulation( 5228): app_time_stats: avg=67.47ms min=37.96ms max=122.74ms count=14

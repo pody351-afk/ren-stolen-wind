@@ -1,0 +1,30 @@
+[   11.977345] audit: type=1400 audit(1798494519.975:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="balena-etcher" pid=839 comm="apparmor_parser"
+[   12.014391] audit: type=1400 audit(1798494520.012:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="bfdd" pid=840 comm="apparmor_parser"
+[   12.014408] audit: type=1400 audit(1798494520.012:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="babeld" pid=838 comm="apparmor_parser"
+[   12.015155] audit: type=1400 audit(1798494520.013:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="alsamixer" pid=837 comm="apparmor_parser"
+[   12.016061] audit: type=1400 audit(1798494520.014:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="brave" pid=842 comm="apparmor_parser"
+[   12.016822] audit: type=1400 audit(1798494520.014:11): apparmor="STATUS" operation="profile_load" profile="unconfined" name="buildah" pid=843 comm="apparmor_parser"
+[   13.719380] 8021q: 802.1Q VLAN Support v1.8
+[   13.794251] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[   13.794410] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[   13.794527] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[   13.795319] faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+[   13.795325] cfg80211: failed to load regulatory.db
+[   14.588677] systemd-fstab-generator[1064]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   14.868122] EXT4-fs (dm-0): resizing filesystem from 19370235 to 39031035 blocks
+[   15.410375] EXT4-fs (dm-0): resized filesystem to 39031035
+[   15.418281] ephemeral0: Can't lookup blockdev
+[   15.463270] systemd-fstab-generator[1156]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   15.912319] ephemeral0: Can't lookup blockdev
+[   16.185284] loop2: detected capacity change from 0 to 8
+[   16.557329] nvme nvme0: using unchecked data buffer
+[   17.140970] NET: Registered PF_QIPCRTR protocol family
+[   21.464776] systemd-fstab-generator[1771]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   21.728472] zram: Added device: zram0
+[   21.741369] zram0: detected capacity change from 0 to 6291456
+[   21.745690] Adding 3145724k swap on /dev/zram0.  Priority:-1 extents:1 across:3145724k SS
+[   24.396208] kauditd_printk_skb: 180 callbacks suppressed
+[   24.396210] audit: type=1400 audit(1798494532.321:192): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1890 comm="apparmor_parser"
+[   24.729006] Initializing XFRM netlink socket
+[   24.773362] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[  103.491330] /proc/cgroups lists only v1 controllers, use cgroup.controllers of root cgroup for v2 info
