@@ -2,7 +2,7 @@ P=com.renstolenwind.game
 a(){ timeout 40 adb "$@"; }
 s(){ timeout 40 adb exec-out screencap -p > out/a_$1.png; }
 (adb logcat -v time > /tmp/l.txt 2>/dev/null &)
-(for i in $(seq 1 200); do echo "$(date +%T) $(timeout 8 adb shell 'cat /proc/loadavg; free -m | sed -n 2p' 2>&1 | tr '\n' ' ')"; sleep 5; done > out/load.txt &)
+(for i in $(seq 1 45); do echo "$(date +%T) $(timeout 8 adb shell 'cat /proc/loadavg; free -m | sed -n 2p' 2>&1 | tr '\n' ' ')"; sleep 5; done > out/load.txt &)
 a shell settings put secure immersive_mode_confirmations confirmed
 a shell settings put global hide_error_dialogs 1
 timeout 120 adb install -r out/ren-test.apk
@@ -21,4 +21,4 @@ a shell input keyevent 3; sleep 4; a shell am start -W -n $P/.MainActivity >> ou
 a shell dumpsys meminfo $P | grep -E "TOTAL|Graphics" > out/mem.txt
 a shell pidof $P > out/pid.txt || echo dead > out/pid.txt
 grep -E "FATAL|AndroidRuntime|ANR in|chromium|Capacitor|lowmemory|died|crash" /tmp/l.txt | tail -120 > out/log.txt; tail -40 /tmp/l.txt > out/tail.txt
-true
+pkill -f "seq 1 45" ; pkill adb; true
