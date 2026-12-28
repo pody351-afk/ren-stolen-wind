@@ -12,8 +12,8 @@ adb shell input tap 1500 595; sleep 7; s 3
 adb shell input tap 2150 90; sleep 5; s 4
 adb shell input keyevent 4; sleep 3; adb shell input tap 470 350; sleep 4; s 5
 adb shell input tap 470 900; sleep 16; s 6
-adb shell input swipe 300 850 420 850 2500; s 7
-adb shell input tap 2100 850; s 8
+adb shell input swipe 345 870 480 870 2500; s 7
+adb shell input tap 2240 915; s 8
 adb shell input keyevent 4; sleep 2; s 9
 adb shell input keyevent 3; sleep 4; adb shell am start -W -n $P/.MainActivity >> out/start.txt; sleep 4; s 10
 adb shell dumpsys meminfo $P | grep -E "TOTAL|Graphics" > out/mem.txt
