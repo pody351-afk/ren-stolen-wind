@@ -6,7 +6,7 @@
 <p id="l" hidden><a href="en.html">English</a><a href="ar.html">عربي</a></p><noscript><a href="en.html">English</a> <a href="ar.html">عربي</a></noscript>
 <script>
 /* يفتح نسخة لغة واحدة بس: اختيار اللاعب، وإلا لغة جهازه */
-{let l=location.hash.slice(1);if(l!='ar'&&l!='en')l='';
+{let l=location.hash.slice(1).split("&")[0];if(l!='ar'&&l!='en')l='';
 try{if(l)localStorage.setItem('ren_lang',l);else l=localStorage.getItem('ren_lang')||''}catch(e){}
 if(l!='ar'&&l!='en')l=((navigator.languages||[navigator.language||'']).map(x=>x.slice(0,2)).find(x=>x=='ar'||x=='en'))||'en';
 fetch(l+'.html').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{document.open();document.write(t);document.close()}).catch(()=>{document.getElementById('l').hidden=false})}
