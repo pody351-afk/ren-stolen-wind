@@ -1,0 +1,25 @@
+name: ios-store
+on:
+  push:
+    branches: [ios-store]
+permissions:
+  contents: read
+concurrency: ios-store
+jobs:
+  upload:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 24}
+      - run: npm ci && npx cap sync ios
+      - run: bash ci/ios_store.sh
+        env:
+          ASC_KEY: ${{ secrets.ASC_KEY }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER: ${{ secrets.ASC_ISSUER }}
+          TEAM: LR33LCFSCC
+          BUILD: ${{ github.run_number }}
+      - if: always()
+        run: rm -rf "$RUNNER_TEMP/k.p8"
