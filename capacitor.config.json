@@ -16,6 +16,9 @@
   "SystemBars": {
    "hidden": true,
    "style": "DARK"
+  },
+  "App": {
+   "disableBackButtonHandler": true
   }
  }
 }
