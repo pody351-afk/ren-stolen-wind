@@ -1,0 +1,14 @@
+** BUILD SUCCEEDED **
+ 66M	dd/Build/Products/Release-iphonesimulator/App.app
+App
+AppIcon60x60@2x.png
+AppIcon76x76@2x~ipad.png
+Assets.car
+Base.lproj
+Capacitor_Capacitor.bundle
+capacitor.config.json
+config.xml
+Info.plist
+PkgInfo
+PrivacyInfo.xcprivacy
+public

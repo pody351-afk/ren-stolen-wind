@@ -1,0 +1,40 @@
+12-29 21:45:05.723 W/YouTubeMusic( 1897): Caused by: efc
+12-29 21:45:05.723 W/YouTubeMusic( 1897): 	at zgl.run(PG:13)
+12-29 21:45:05.723 W/YouTubeMusic( 1897): 	... 5 more
+12-29 21:45:05.704 I/PackageWatchdog(  536): Not pruning observers, elapsed time: 0ms
+12-29 21:45:05.749 I/PackageWatchdog(  536): Saving observer state to file
+12-29 21:45:05.768 I/PackageWatchdog(  536): Syncing health check requests for packages: {}
+12-29 21:45:05.768 I/ExplicitHealthCheckController(  536): Service not ready to get health check supported packages. Binding...
+12-29 21:45:05.772 I/ExplicitHealthCheckController(  536): Explicit health check service is bound
+12-29 21:45:05.774 I/PackageWatchdog(  536): Syncing health check requests for packages: {}
+12-29 21:45:05.774 I/ExplicitHealthCheckController(  536): Service not ready to get health check supported packages. Binding...
+12-29 21:45:05.774 I/ExplicitHealthCheckController(  536): Not binding to service, service already connecting
+12-29 21:45:05.775 I/ExplicitHealthCheckController(  536): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-29 21:45:05.776 I/ExplicitHealthCheckController(  536): Service initialized, syncing requests
+12-29 21:45:05.784 I/PackageWatchdog(  536): Syncing health check requests for packages: {}
+12-29 21:45:05.784 D/ExplicitHealthCheckController(  536): Getting health check supported packages
+12-29 21:45:05.786 I/ExplicitHealthCheckController(  536): Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-29 21:45:05.786 D/PackageWatchdog(  536): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-29 21:45:05.786 D/ExplicitHealthCheckController(  536): Getting health check requested packages
+12-29 21:45:05.791 I/ExplicitHealthCheckController(  536): Explicit health check requested packages []
+12-29 21:45:05.791 I/ExplicitHealthCheckController(  536): No more health check requests, unbinding...
+12-29 21:45:05.792 I/ExplicitHealthCheckController(  536): Explicit health check service is unbound
+12-29 21:45:05.823 I/RescueParty(  536): Starting to observe: [com.google.android.permissioncontroller], updated namespace: permissions
+12-29 21:45:05.824 I/PackageWatchdog(  536): Syncing state, reason: observing new packages
+12-29 21:45:05.824 D/PackageWatchdog(  536): rescue-party-observer added the following packages to monitor [com.google.android.permissioncontroller]
+12-29 21:45:05.824 I/PackageWatchdog(  536): Syncing state, reason: updated observers
+12-29 21:45:05.824 I/PackageWatchdog(  536): Not pruning observers, elapsed time: 0ms
+12-29 21:45:05.824 I/PackageWatchdog(  536): Saving observer state to file
+12-29 21:45:05.832 I/PackageWatchdog(  536): Syncing health check requests for packages: {}
+12-29 21:45:05.832 I/ExplicitHealthCheckController(  536): Service not ready to get health check supported packages. Binding...
+12-29 21:45:05.838 I/ExplicitHealthCheckController(  536): Explicit health check service is bound
+12-29 21:45:05.840 I/ExplicitHealthCheckController(  536): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-29 21:45:05.840 I/ExplicitHealthCheckController(  536): Service initialized, syncing requests
+12-29 21:45:05.842 I/PackageWatchdog(  536): Syncing health check requests for packages: {}
+12-29 21:45:05.842 D/ExplicitHealthCheckController(  536): Getting health check supported packages
+12-29 21:45:05.843 I/ExplicitHealthCheckController(  536): Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-29 21:45:05.843 D/PackageWatchdog(  536): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-29 21:45:05.843 D/ExplicitHealthCheckController(  536): Getting health check requested packages
+12-29 21:45:05.843 I/ExplicitHealthCheckController(  536): Explicit health check requested packages []
+12-29 21:45:05.844 I/ExplicitHealthCheckController(  536): No more health check requests, unbinding...
+12-29 21:45:05.844 I/ExplicitHealthCheckController(  536): Explicit health check service is unbound

@@ -1,0 +1,130 @@
+21:39:52 3.18 0.75 0.25 28/1207 1805 Mem:             3922        3611         310           4          21 
+21:39:58 6.13 1.41 0.46 50/1911 2732 Mem:             3922        3664         257           4          18 
+21:40:03 10.84 2.46 0.81 34/1934 3276 Mem:             3922        3635         286          10          21 
+21:40:08 14.54 3.37 1.11 18/2082 3595 Mem:             3922        3579         342          10          23 
+21:40:13 17.30 4.12 1.37 29/2331 4085 Mem:             3922        3679         242          11          30 
+21:40:18 17.52 4.39 1.47 31/2400 4328 Mem:             3922        3732         189          12          35 
+21:40:23 18.52 4.81 1.62 11/2377 4405 Mem:             3922        3690         231          13          35 
+21:40:29 18.55 5.05 1.72 5/2379 4517 Mem:             3922        3491         430          13          38 
+21:40:34 17.87 5.13 1.76 3/2380 4567 Mem:             3922        3484         437          13          39 
+21:40:39 16.84 5.13 1.78 13/2408 4698 Mem:             3922        3492         429          14          44 
+21:40:44 16.85 5.33 1.86 4/2418 4802 Mem:             3922        3587         335          14          48 
+21:40:49 16.14 5.37 1.90 2/2413 5107 Mem:             3922        3510         412          13          50 
+21:40:54 14.93 5.30 1.89 2/2372 5115 Mem:             3922        3505         416          13          50 
+21:40:59 13.81 5.23 1.89 5/2353 5260 Mem:             3922        3500         421          13          52 
+21:41:04 12.79 5.16 1.88 5/2346 5291 Mem:             3922        3531         390          14          52 
+21:41:09 13.21 5.37 1.97 4/2302 5334 Mem:             3922        3538         383          14          55 
+21:41:14 12.39 5.33 1.97 1/2284 5345 Mem:             3922        3490         431          14          55 
+21:41:19 11.40 5.24 1.96 1/2249 5360 Mem:             3922        3486         436          14          56 
+21:41:24 10.48 5.15 1.95 1/2248 5372 Mem:             3922        3488         434          14          56 
+21:41:29 9.64 5.07 1.94 1/2225 5379 Mem:             3922        3488         434          14          56 
+21:41:34 8.31 4.93 1.93 1/2226 5387 Mem:             3922        3488         433          14          56 
+21:41:39 7.64 4.85 1.92 1/2222 5396 Mem:             3922        3487         434          14          56 
+21:41:44 7.03 4.77 1.91 1/2218 5403 Mem:             3922        3479         442          14          56 
+21:41:49 6.47 4.69 1.90 1/2242 5480 Mem:             3922        3463         459          14          58 
+21:41:54 5.95 4.61 1.89 1/2242 5488 Mem:             3922        3464         457          14          58 
+21:42:00 5.47 4.54 1.88 1/2231 5503 Mem:             3922        3465         456          14          58 
+21:42:05 5.03 4.46 1.87 1/2232 5516 Mem:             3922        3466         455          14          58 
+21:42:10 4.63 4.39 1.86 1/2218 5523 Mem:             3922        3467         454          14          58 
+21:42:15 4.26 4.31 1.85 1/2218 5530 Mem:             3922        3468         454          14          58 
+21:42:20 3.92 4.24 1.84 1/2192 5535 Mem:             3922        3468         453          14          58 
+21:42:25 3.60 4.17 1.83 1/2193 5543 Mem:             3922        3468         453          14          58 
+21:42:30 3.31 4.10 1.82 1/2193 5550 Mem:             3922        3468         453          14          58 
+21:42:35 3.05 4.03 1.81 1/2197 5561 Mem:             3922        3468         453          14          58 
+21:42:40 2.80 3.97 1.80 1/2191 5581 Mem:             3922        3467         454          14          58 
+21:42:45 4.18 4.23 1.90 26/2194 5637 Mem:             3922        3467         454          14          58 
+21:42:50 3.93 4.18 1.89 2/2315 5824 Mem:             3922        3557         364          19          59 
+21:42:55 4.01 4.19 1.91 6/2302 5833 Mem:             3922        3558         363          23          59 
+21:43:00 3.77 4.14 1.90 3/2296 5844 Mem:             3922        3572         349          17          59 
+21:43:06 3.71 4.12 1.91 6/2296 5854 Mem:             3922        3582         339          17          59 
+21:43:11 3.49 4.07 1.90 6/2295 5872 Mem:             3922        3583         339          17          59 
+21:43:16 3.29 4.02 1.90 3/2292 5882 Mem:             3922        3576         345          17          59 
+21:43:21 3.51 4.05 1.92 7/2304 5905 Mem:             3922        3613         308          20          59 
+21:43:26 3.71 4.08 1.94 1/2301 5919 Mem:             3922        3680         241          20          59 
+21:43:31 3.41 4.01 1.93 2/2301 5930 Mem:             3922        3678         243          18          59 
+21:43:36 3.22 3.96 1.93 3/2301 5940 Mem:             3922        3707         214          21          59 
+21:43:42 3.12 3.93 1.93 5/2302 5946 Mem:             3922        3724         197          32          59 
+21:43:47 2.95 3.88 1.92 13/2312 5961 Mem:             3922        3730         192          32          59 
+21:43:52 3.52 3.98 1.97 3/2304 5972 Mem:             3922        3734         187          33          59 
+21:43:57 3.56 3.98 1.98 2/2304 5997 Mem:             3922        3734         187          33          59 
+21:44:02 3.75 4.02 2.00 5/2304 6024 Mem:             3922        3724         197          33          59 
+21:44:07 3.53 3.97 1.99 3/2304 6050 Mem:             3922        3725         196          33          59 
+21:44:12 3.73 4.00 2.02 4/2305 6077 Mem:             3922        3727         194          33          59 
+21:44:17 3.75 4.00 2.03 52/2304 6101 Mem:             3922        3734         187          33          59 
+21:44:23 3.53 3.95 2.02 2/2305 6112 Mem:             3922        3735         186          33          59 
+21:44:28 3.41 3.92 2.02 2/2287 6139 Mem:             3922        3738         183          33          59 
+21:44:33 3.45 3.92 2.03 12/2287 6166 Mem:             3922        3741         180          33          59 
+21:44:38 3.34 3.89 2.03 5/2287 6192 Mem:             3922        3742         180          33          59 
+21:44:43 4.11 4.04 2.09 7/2288 6219 Mem:             3922        3742         180          33          59 
+21:44:48 4.26 4.07 2.11 3/2283 6257 Mem:             3922        3751         171          35          59 
+21:44:53 4.40 4.10 2.13 14/2284 6275 Mem:             3922        3757         164          33          59 
+21:44:59 4.45 4.12 2.15 2/2282 6294 Mem:             3922        3524         397          37          51 
+21:45:04 4.25 4.08 2.15 8/2285 6304 Mem:             3922        3529         392          33          52 
+21:45:09 * daemon not running; starting now at tcp:5037 * daemon started successfully adb: device 'emulator-5554' not found 
+21:45:14 5.78 4.43 2.28 6/2259 6390 Mem:             3922        3576         345          33          53 
+21:45:19 adb: device 'emulator-5554' not found 
+21:45:24 adb: device 'emulator-5554' not found 
+21:45:29 adb: device 'emulator-5554' not found 
+21:45:34 adb: device 'emulator-5554' not found 
+21:45:39 adb: device 'emulator-5554' not found 
+21:45:44 adb: device 'emulator-5554' not found 
+21:45:49 adb: device 'emulator-5554' not found 
+21:45:54 adb: device 'emulator-5554' not found 
+21:45:59 adb: device 'emulator-5554' not found 
+21:46:04 adb: device 'emulator-5554' not found 
+21:46:09 adb: device 'emulator-5554' not found 
+21:46:14 adb: device 'emulator-5554' not found 
+21:46:19 adb: device 'emulator-5554' not found 
+21:46:24 adb: device 'emulator-5554' not found 
+21:46:29 adb: device 'emulator-5554' not found 
+21:46:34 adb: device 'emulator-5554' not found 
+21:46:39 adb: device 'emulator-5554' not found 
+21:46:44 adb: device 'emulator-5554' not found 
+21:46:49 adb: device 'emulator-5554' not found 
+21:46:54 adb: device 'emulator-5554' not found 
+21:46:59 adb: device 'emulator-5554' not found 
+21:47:04 adb: device 'emulator-5554' not found 
+21:47:09 adb: device 'emulator-5554' not found 
+21:47:14 adb: device 'emulator-5554' not found 
+21:47:19 adb: device 'emulator-5554' not found 
+21:47:24 adb: device 'emulator-5554' not found 
+21:47:29 adb: device 'emulator-5554' not found 
+21:47:34 adb: device 'emulator-5554' not found 
+21:47:39 adb: device 'emulator-5554' not found 
+21:47:44 adb: device 'emulator-5554' not found 
+21:47:49 adb: device 'emulator-5554' not found 
+21:47:54 adb: device 'emulator-5554' not found 
+21:47:59 adb: device 'emulator-5554' not found 
+21:48:04 adb: device 'emulator-5554' not found 
+21:48:09 adb: device 'emulator-5554' not found 
+21:48:14 adb: device 'emulator-5554' not found 
+21:48:19 adb: device 'emulator-5554' not found 
+21:48:25 adb: device 'emulator-5554' not found 
+21:48:30 adb: device 'emulator-5554' not found 
+21:48:35 adb: device 'emulator-5554' not found 
+21:48:40 adb: device 'emulator-5554' not found 
+21:48:45 adb: device 'emulator-5554' not found 
+21:48:50 adb: device 'emulator-5554' not found 
+21:48:55 adb: device 'emulator-5554' not found 
+21:49:00 adb: device 'emulator-5554' not found 
+21:49:05 adb: device 'emulator-5554' not found 
+21:49:10 adb: device 'emulator-5554' not found 
+21:49:15 adb: device 'emulator-5554' not found 
+21:49:20 adb: device 'emulator-5554' not found 
+21:49:25 adb: device 'emulator-5554' not found 
+21:49:30 adb: device 'emulator-5554' not found 
+21:49:35 adb: device 'emulator-5554' not found 
+21:49:40 adb: device 'emulator-5554' not found 
+21:49:45 adb: device 'emulator-5554' not found 
+21:49:50 adb: device 'emulator-5554' not found 
+21:49:55 adb: device 'emulator-5554' not found 
+21:50:00 adb: device 'emulator-5554' not found 
+21:50:05 adb: device 'emulator-5554' not found 
+21:50:10 adb: device 'emulator-5554' not found 
+21:50:15 adb: device 'emulator-5554' not found 
+21:50:20 adb: device 'emulator-5554' not found 
+21:50:25 adb: device 'emulator-5554' not found 
+21:50:30 adb: device 'emulator-5554' not found 
+21:50:35 adb: device 'emulator-5554' not found 
+21:50:40 adb: device 'emulator-5554' not found 
+21:50:45 adb: device 'emulator-5554' not found 
