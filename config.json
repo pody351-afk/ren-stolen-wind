@@ -1,0 +1,17 @@
+{
+ "latest": {
+  "android": "1.0.0",
+  "ios": "1.0.0"
+ },
+ "min": {
+  "android": "1.0.0",
+  "ios": "1.0.0"
+ },
+ "store": {
+  "android": "",
+  "ios": "",
+  "apple_provider": ""
+ },
+ "tune": {},
+ "news": {}
+}

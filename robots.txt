@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pody351-afk.github.io/ren-stolen-wind/sitemap.xml

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>REN: The Stolen Wind</title><meta name="robots" content="noindex"><meta name="theme-color" content="#08050c"><meta property="og:type" content="website"><meta property="og:title" content="REN: The Stolen Wind"><meta property="og:description" content="A black fox ninja, one giant sword and 12 painted worlds that lost their wind."><meta property="og:image" content="https://pody351-afk.github.io/ren-stolen-wind/cover.jpg"><meta name="twitter:card" content="summary_large_image"><style>body{margin:0;min-height:100svh;display:grid;place-items:center;align-content:center;gap:18px;background:#08050c;color:#f0d59a;font:18px system-ui,sans-serif;text-align:center}img{width:min(340px,70vw)}a{color:#fff3d6;border:1px solid #ff8f9f;background:#7d1128;padding:14px 24px;text-decoration:none}</style></head><body><img src="../a/logo_t.webp" alt="REN: The Stolen Wind"><p id="t"></p><a id="p" href="../">Play</a>
+<script>
+const S={"android": "", "ios": "", "apple_provider": ""},q=new URLSearchParams(location.search),u=navigator.userAgent,ar=(navigator.language||'').slice(0,2)=='ar',
+os=q.get('to')||(/android/i.test(u)?'android':/iphone|ipad|ipod/i.test(u)||/mac/i.test(navigator.platform)&&navigator.maxTouchPoints>1?'ios':'web');
+if(ar){document.documentElement.lang='ar';document.documentElement.dir='rtl'}document.getElementById('p').textContent=ar?'العب من المتصفح':'Play in the browser';
+const clean=s=>(s||'').replace(/[^\w.-]/g,'').slice(0,60),src=clean(q.get('utm_source')),med=clean(q.get('utm_medium')),cam=clean(q.get('utm_campaign'));let to='';
+if(os=='android'&&S.android){to=new URL(S.android);const r=new URLSearchParams();if(src)r.set('utm_source',src);if(med)r.set('utm_medium',med);if(cam)r.set('utm_campaign',cam);for(const k of['gclid','gbraid','wbraid'])if(q.get(k))r.set(k,q.get(k));if([...r].length)to.searchParams.set('referrer',r.toString())}
+else if(os=='ios'&&S.ios){to=new URL(S.ios);if(S.apple_provider&&(cam||src)){to.searchParams.set('pt',S.apple_provider);to.searchParams.set('ct',(cam||src).slice(0,40));to.searchParams.set('mt','8')}}
+else if(os=='web')to=new URL('../about/'+(ar?'ar/':''),location.href);
+else to=new URL('../',location.href);
+document.getElementById('t').textContent=ar?'لحظة واحدة…':'One moment…';window.__to=String(to);if(!q.has('stay'))location.replace(to);
+</script></body></html>
