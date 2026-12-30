@@ -1,5 +1,5 @@
 set -eo pipefail
-X=$(ls -d /Applications/Xcode_26*.app /Applications/Xcode_27*.app 2>/dev/null | grep -vi beta | sort -V | tail -1); [ -n "$X" ] && sudo xcode-select -s "$X"
+X=$(ls -d /Applications/Xcode_26*.app /Applications/Xcode_27*.app 2>/dev/null | grep -vi beta | sort -V | tail -1 || true); ls -d /Applications/Xcode*.app; if [ -n "$X" ]; then sudo xcode-select -s "$X"; fi
 xcodebuild -version
 xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -archivePath dd/ren.xcarchive \
   DEVELOPMENT_TEAM="$TEAM" CURRENT_PROJECT_VERSION="$BUILD" CODE_SIGN_IDENTITY="-" CODE_SIGN_STYLE=Manual AD_HOC_CODE_SIGNING_ALLOWED=YES archive > /tmp/x.txt 2>&1 || { grep -E "error|BUILD|ARCHIVE" /tmp/x.txt | tail -30; exit 1; }
